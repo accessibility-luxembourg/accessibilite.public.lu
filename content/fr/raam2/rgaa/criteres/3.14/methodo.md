@@ -1,4 +1,4 @@
-######  iOS et Android
+###### iOS et Android
 
 1. Repérer dans l’écran les médias temporels synchronisés (pré-enregistrés ou en direct) qui disposent d’une piste de sous-titres parlés.
 1. Pour chacun :

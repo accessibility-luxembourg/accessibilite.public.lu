@@ -1,7 +1,7 @@
 ###### iOS 
 
 1. Activer le **lecteur d’écran** et naviguer jusqu’aux composants permettant d’accéder aux actions identifiées au {% crit 5.12 %}.
-1. Activer chacune des actions :  
+1. Activer chacune des actions :  
 	- directement depuis le premier niveau du rotor, 
 	- sinon sélectionner « Actions », puis glisser un doigt vers le haut ou vers le bas pour faire défiler les actions disponibles. 
 1. Sélectionner une à une chacune des actions.

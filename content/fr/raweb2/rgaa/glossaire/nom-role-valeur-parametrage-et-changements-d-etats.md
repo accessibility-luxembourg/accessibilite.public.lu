@@ -10,7 +10,7 @@ Un composant peut s’appuyer sur un élément interactif HTML ou sur un éléme
 Dans de nombreux cas, l’intitulé visible constitue le nom accessible du composant.
 
 - **La valeur** est par exemple, l’élément sélectionné d’une liste déroulante ou la valeur actuelle d’un curseur (`slider`).
-- **Le rôle** correspond au type d’élément défini par la spécification HTML ou WAI-ARIA (comme l’élément  `<button>` ou l’attribut WAI-ARIA `role="button"`).
+- **Le rôle** correspond au type d’élément défini par la spécification HTML ou WAI-ARIA (comme l’élément `<button>` ou l’attribut WAI-ARIA `role="button"`).
 - **Le paramétrage** correspond aux informations particulières d’un composant, généralement mis à disposition par WAI-ARIA. Par exemple `aria-controls` est un paramètre qui transmet aux APIs l’information que le composant contrôle tel ou tel contenu (référencé par son identifiant -- attribut `id`).
 - **Les changements d’état** sont également mis à disposition par WAI-ARIA. Par exemple `aria-expanded` est un état permettant de signaler aux APIs que le composant est « ouvert » ou « fermé ». À noter qu’un état peut également être transmis par le nom accessible, lorsqu’il est changé dynamiquement pour correspondre à l’état de la zone contrôlée notamment.
 

@@ -2,7 +2,7 @@
 title: Information d’accessibilité
 ---
 
-Les informations d’accessibilité sont toutes les informations (attributs, relations programmatiques, noms accessibles, etc.) nécessaires pour rendre un contenu accessible. Par exemple : le nom accessible d’un élément graphique, la sémantique d’un passage de texte, le titre d’un cadre en ligne ...
+Les informations d’accessibilité sont toutes les informations (attributs, relations programmatiques, noms accessibles, etc.) nécessaires pour rendre un contenu accessible. Par exemple : le nom accessible d’un élément graphique, la sémantique d’un passage de texte, le titre d’un cadre en ligne…
 
 Par exemple, en HTML, l’attribut `alt` d’une image est une information d’accessibilité.
 

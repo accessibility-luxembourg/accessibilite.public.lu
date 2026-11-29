@@ -5,14 +5,14 @@ L’accessibilité numérique consiste à rendre les sites Internet et applicati
 
 - perceptibles : par exemple, faciliter la perception visuelle et auditive du contenu par l’utilisateur ; proposer des équivalents textuels à tout contenu non textuel ; créer un contenu qui puisse être présenté de différentes manières sans perte d’information ni de structure (par exemple avec une mise en page simplifiée) ;
 - utilisables : par exemple, fournir à l’utilisateur des éléments d’orientation pour naviguer, trouver le contenu ; rendre toutes les fonctionnalités accessibles au clavier ; laisser à l’utilisateur suffisamment de temps pour lire et utiliser le contenu ; ne pas concevoir de contenu susceptible de provoquer des crises d’épilepsie ;
-- compréhensibles : par exemple, faire en sorte que les pages fonctionnent de manière prévisible ; aider l’utilisateur à corriger les erreurs de saisie ;
+- compréhensibles : par exemple, faire en sorte que les pages fonctionnent de manière prévisible ; aider l’utilisateur à corriger les erreurs de saisie ;
 - et robustes : par exemple, optimiser la compatibilité avec les utilisations actuelles et futures, y compris avec les technologies d’assistance.
 
 ### Rappel du champ d’application
 
 #### Contenus concernés
 
-D’après les articles 1 et 2 de la [loi du 28 mai 2019](http://legilux.public.lu/eli/etat/leg/loi/2019/05/28/a373/jo), les organismes du secteur public concernés par cette loi sont les suivants:
+D’après les articles 1 et 2 de la [loi du 28 mai 2019](http://legilux.public.lu/eli/etat/leg/loi/2019/05/28/a373/jo), les organismes du secteur public concernés par cette loi sont les suivants :
 
 - l’État ;
 - les communes ;
@@ -63,7 +63,7 @@ Si le contenu ou la fonctionnalité concerne les missions principales d’un org
 
 Afin de déterminer l’existence d’une telle charge, l’organisme concerné tient compte notamment des circonstances suivantes :
 
-- la taille, les ressources et la nature de l’organisme du secteur public concerné; et
+- la taille, les ressources et la nature de l’organisme du secteur public concerné ; et
 - l’estimation des coûts et des avantages pour l’organisme du secteur public concerné par rapport à l’avantage estimé pour les personnes handicapées, compte tenu de la fréquence et de la durée d’utilisation du site Internet ou de l’application mobile spécifique.
 
 La taille de l’organisme est déterminée par la composition de son effectif, le nombre, la position et la répartition de ses usagers ou clients, l’importance, la diversité et le volume de ses activités et prestations, ainsi que l’étendue territoriale de ses interventions.

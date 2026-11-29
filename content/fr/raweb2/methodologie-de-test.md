@@ -53,14 +53,14 @@ L’échantillon sur lequel est réalisé l’audit d’un [site web](glossaire.
 1. la page ou un ensemble de pages constituant la [documentation](./glossaire.html#documentation) du site web (si elles sont différentes de la page «&nbsp;accessibilité&nbsp;» et de la page «&nbsp;aide&nbsp;»)&nbsp;;
 1. la page ou un ensemble de pages constituant la [documentation](./glossaire.html#documentation) du [service d’assistance](./glossaire.html#service-d-assistance)&nbsp;;
 1. la page «&nbsp;plan du site&nbsp;»&nbsp;;
-1. au moins une page pertinente pour chaque type de service fourni et toute autre utilisation principale prévue (ex.&nbsp;: rubriques de 1er niveau dans l’arborescence), y compris la fonctionnalité de recherche (voir ci-dessous si vous êtes concernés par la loi du 8 mars 2023)&nbsp;;
+1. au moins une page pertinente pour chaque type de service fourni et toute autre utilisation principale prévue (ex.&nbsp;: rubriques de 1<sup>er</sup> niveau dans l’arborescence), y compris la fonctionnalité de recherche (voir ci-dessous si vous êtes concernés par la loi du 8 mars 2023)&nbsp;;
 1. une page contenant au moins un document téléchargeable pertinent, le cas échéant, pour chaque type de service fourni et pour toute autre utilisation principalement prévue&nbsp;;
 1. l’ensemble des pages constituant un processus, par exemple, un formulaire de saisie ou une transaction sur plusieurs pages (voir ci-dessous si vous êtes concernés par la loi du 8 mars 2023)&nbsp;;
 1. des exemples de pages ayant un aspect sensiblement distinct ou présentant un type de contenu différent (ex.&nbsp;: page contenant des tableaux de données, des éléments multimédia, des illustrations, des formulaires, une fonctionnalité de communication en temps réel, etc.).
 
 La sélection des pages auditées ainsi que leur nombre doivent être représentatifs du site. Les statistiques de consultation peuvent notamment être prises en compte lors de la constitution de l’échantillon.
 
-Enfin, s’ajoutent des pages sélectionnées au hasard représentant au moins 10 % des éléments de l’échantillon décrit supra.
+Enfin, s’ajoutent des pages sélectionnées au hasard représentant au moins 10 % des éléments de l’échantillon décrit supra.
 
 ##### Cas des entités concernées par la [loi du 8 mars 2023](https://legilux.public.lu/eli/etat/leg/loi/2023/03/08/a133/jo)
 
@@ -126,11 +126,11 @@ Les pages sont ensuite testées au regard des critères applicables. Ces tests p
 À noter : 
 
   * un critère est validé pour une page donnée lorsque tous les éléments de la page ont passé avec succès les tests permettant de valider le critère&nbsp;;
-  * dès lors qu’un seul élément de la page  ne valide pas les tests d’un critère, le critère ne peut être validé&nbsp;;
+  * dès lors qu’un seul élément de la page ne valide pas les tests d’un critère, le critère ne peut être validé&nbsp;;
   * si la page fait partie d’un processus (faire une déclaration, participer à une consultation publique, prendre un rendez-vous), un critère est validé pour une page du processus uniquement s’il est validé pour toutes les pages du processus.
 
 Certains critères ou thématiques sont applicables à l’ensemble du site et non à une page particulière, il n’est donc pas nécessaire de les évaluer sur toutes les pages de l’échantillon. Dans ce cas, ils peuvent par exemple être évalués sur une seule page de l’échantillon et être considérés comme non applicables sur toutes les autres pages. Cette méthodologie permettant de rapporter les résultats de l’évaluation de ces critères est bien entendu optionnelle. Quelle que soit la méthodologie choisie, il n’y aura pas d’impact sur le taux de conformité global du site. C’est notamment le cas pour les critères et thématiques suivantes&nbsp;:
-  * Le critère 12.2 &laquo;&nbsp;La page "plan du site" est-elle pertinente ?&nbsp;&raquo; 
+  * Le critère 12.2 &laquo;&nbsp;La page «&nbsp;plan du site&nbsp;» est-elle pertinente ?&nbsp;&raquo; 
   * La thématique &laquo;&nbsp;14. Information sur les produits et services&nbsp;&raquo; 
   * La thématique &laquo;&nbsp;16. Services d’assistance&nbsp;&raquo;
 
@@ -161,8 +161,8 @@ Ainsi, bien que la conformité de ces contenus ne soit pas requise, il reste obl
 
 - [Critère 4.15](criteres.html#crit-4-15) : Chaque son déclenché automatiquement est-il contrôlable par l’utilisateur (hors cas particuliers)&nbsp;?
 - [Critère 12.8](criteres.html#crit-12-8) : Dans chaque page web, la navigation ne doit pas contenir de piège au clavier. Cette règle est-elle respectée&nbsp;?
-- [Critère 13.2](criteres.html#crit-13-2) : Pour chaque page web, les mises à jour automatiques de contenu vérifient-elles une de ces conditions (hors cas particuliers) ?
-- [Critère 13.3](criteres.html#crit-13-2) : Dans chaque page web, chaque contenu en mouvement ou clignotant est-il contrôlable par l’utilisateur (hors cas particuliers) ?
+- [Critère 13.2](criteres.html#crit-13-2) : Pour chaque page web, les mises à jour automatiques de contenu vérifient-elles une de ces conditions (hors cas particuliers) ?
+- [Critère 13.3](criteres.html#crit-13-2) : Dans chaque page web, chaque contenu en mouvement ou clignotant est-il contrôlable par l’utilisateur (hors cas particuliers) ?
 - [Critère 13.4](criteres.html#crit-13-4) : Dans chaque page web, les changements brusques de luminosité ou les effets de flash sont-ils correctement utilisés&nbsp;?
 
 Le non-respect de l’un de ces critères ou tests pour l’un des types de contenus énumérés rend le ou les critères correspondants non conformes.
@@ -175,9 +175,9 @@ La conformité d’une page d’un échantillon s’entend uniquement pour la pa
 
 Les contenus non conformes doivent toutefois respecter au moins [le principe de non-interférence](methodo-test.html#principe-de-non-interference)
 
-Par exemple : un composant d’interface non utilisable au clavier (par exemple, un calendrier pour sélectionner une date) qui dispose d’une alternative dans la page (un champ de saisie d’une date)
+Par exemple : un composant d’interface non utilisable au clavier (par exemple, un calendrier pour sélectionner une date) qui dispose d’une alternative dans la page (un champ de saisie d’une date)
 
-Sources : 
+Sources : 
 - [Pages complètes (Traduction en français des WCAG 2.2)](https://www.w3.org/Translations/WCAG22-fr/#cc2)
 - [Understanding Requirement 2 (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/conformance#conf-req2)
 
@@ -187,34 +187,34 @@ Si l’alternative porte sur toute la page, alors c’est le principe de version
 
 Une page web peut être considérée comme conforme si une version de remplacement conforme (ou version alternative conforme) est fournie par l’auteur. 
 
-On admet qu’une version de remplacement à une version non conforme permet d’atteindre la conformité lorsqu’elle : 
+On admet qu’une version de remplacement à une version non conforme permet d’atteindre la conformité lorsqu’elle : 
 
-- se conforme à l’ensemble des critères du présent référentiel ; 
-- fournit toutes les informations et fonctionnalités et dans la même langue que la version non conforme ;
+- se conforme à l’ensemble des critères du présent référentiel ; 
+- fournit toutes les informations et fonctionnalités et dans la même langue que la version non conforme ;
 - est aussi à jour que le contenu de la version non conforme.
 
 Concernant l’accès à cette version de remplacement conforme, au moins l’une de ces conditions doit être respectée&nbsp;:
 
-- la version de remplacement conforme peut être atteinte depuis la version non conforme, grâce à un mécanisme compatible avec l’accessibilité (il est indispensable que le mécanisme qui permet d’atteindre la version de remplacement conforme, soit lui-même conforme, par exemple un bouton avec un nom accessible pertinent) ;
-- ou la version non conforme ne peut être atteinte qu’à partir de la version de remplacement conforme (il n’est pas possible de charger la version non conforme sans être passé par la version de remplacement conforme) ;  
+- la version de remplacement conforme peut être atteinte depuis la version non conforme, grâce à un mécanisme compatible avec l’accessibilité (il est indispensable que le mécanisme qui permet d’atteindre la version de remplacement conforme, soit lui-même conforme, par exemple un bouton avec un nom accessible pertinent) ;
+- ou la version non conforme ne peut être atteinte qu’à partir de la version de remplacement conforme (il n’est pas possible de charger la version non conforme sans être passé par la version de remplacement conforme) ;  
 - ou la version non conforme peut être atteinte seulement à partir d’une autre page conforme qui fournit aussi un mécanisme pour atteindre la version de remplacement conforme. 
 
 Le principe de version de remplacement conforme est identifié dans la norme EN 301 549 au critère 9.6 WCAG <span lang="en">conformance requirements</span>, note 2.
 
-Source : [Version de remplacement conforme (Traduction en français des WCAG 2.2)](https://www.w3.org/Translations/WCAG22-fr/#dfn-conforming-alternate-versions)
+Source : [Version de remplacement conforme (Traduction en français des WCAG 2.2)](https://www.w3.org/Translations/WCAG22-fr/#dfn-conforming-alternate-versions)
 
 
-Des techniques WCAG viennent également documenter certaines modalités de mise à disposition des versions de remplacement conformes :
+Des techniques WCAG viennent également documenter certaines modalités de mise à disposition des versions de remplacement conformes :
 
 - <a href="https://www.w3.org/WAI/WCAG22/Techniques/failures/F19" lang="en">F19: Failure of Conformance Requirement 1 due to not providing a method for the user to find the alternative conforming version of a non-conforming web page.</a>
 - <a href="https://www.w3.org/WAI/WCAG22/Techniques/failures/F19" lang="en">G136: Providing a link at the beginning of a nonconforming web page that points to a conforming alternate version</a>
-- <a href="https://www.w3.org/WAI/WCAG22/Techniques/client-side-script/SCR38" lang="en">SCR38:Creating a conforming alternate version for a web page designed with progressive enhancement</a>
+- <a href="https://www.w3.org/WAI/WCAG22/Techniques/client-side-script/SCR38" lang="en">SCR38: Creating a conforming alternate version for a web page designed with progressive enhancement</a>
 
 ### Outils
 
 L’outil le plus utile reste l’inspecteur de code que propose chaque navigateur. Il permet de rechercher facilement les éléments et les attributs requis pour un examen par un test d’accessibilité. Désormais, les outils de développement proposent également des fonctionnalités permettant d’avoir accès aux propriétés de l’arbre d’accessibilité exposé par le navigateur. Ces informations ne remplacent cependant pas la nécessité d’avoir recours à une assistance technique lorsqu’un critère ou un test l’exige.
 
-Les aides techniques listées dans l’environnement de test retenu constituent un second ensemble d’outils indispensables (voir la rubrique [Environnement de test](environnement.html#contenu)). Ils sont, en effet, requis pour s’assurer d’une restitution correcte de contenus accessibles (les alternatives aux images, les intitulés de lien, les titres de tableau, ...) dans le cas notamment où l’examen du code seul ne suffirait pas.
+Les aides techniques listées dans l’environnement de test retenu constituent un second ensemble d’outils indispensables (voir la rubrique [Environnement de test](environnement.html#contenu)). Ils sont, en effet, requis pour s’assurer d’une restitution correcte de contenus accessibles (les alternatives aux images, les intitulés de lien, les titres de tableau, etc.) dans le cas notamment où l’examen du code seul ne suffirait pas.
 
 D’autres outils sont disponibles pour aider à la recherche des éléments de contenu. Ils se présentent souvent comme des extensions au navigateur et permettent d’explorer un ou plusieurs aspects d’un test d’accessibilité.
 
@@ -225,13 +225,13 @@ Les barres d’outils suivantes sont des extensions de navigateur qui vont facil
 
 Au-delà de la simple barre d’outil, d’autres outils fournissent une analyse complète du document en signalant visuellement sur la page les erreurs d’accessibilité ou à l’inverse les éléments qui lui sont bénéfiques. Des filtres permettent alors souvent de n’afficher que certains de ces aspects. C’est ce que propose Wave, une solution disponible à la fois [en ligne](http://wave.webaim.org) et comme [extension de navigateur](https://wave.webaim.org/extension/).
 
-Bien qu’il ne soit plus requis de contrôler la validité du code source, il peut être utile, à des fins de recherches d’anomalies, d’utiliser le validateur HTML. La validation du code source d’un document HTML utilise le [validateur en ligne du W3C](https://validator.w3.org/nu/). À noter que pour valider le code source généré par le navigateur, il faut utiliser l’option "Text input" de la liste de sélection intitulée "Check by" et copier dans la zone de saisie multiligne qui est alors proposée, la source HTML disponible à partir de l’inspecteur de code du navigateur.
+Bien qu’il ne soit plus requis de contrôler la validité du code source, il peut être utile, à des fins de recherches d’anomalies, d’utiliser le validateur HTML. La validation du code source d’un document HTML utilise le [validateur en ligne du W3C](https://validator.w3.org/nu/). À noter que pour valider le code source généré par le navigateur, il faut utiliser l’option « Text input » de la liste de sélection intitulée « Check by » et copier dans la zone de saisie multiligne qui est alors proposée, la source HTML disponible à partir de l’inspecteur de code du navigateur.
 Des extensions de navigateur sont aussi disponibles, mais il faut être vigilant, car les algorithmes de validation de ces extensions ne sont pas forcément à jour par rapport au validateur du W3C et les résultats obtenus peuvent donc être différents.
 
 La vérification des contrastes de couleurs bénéficie de différents outils :
 
 - [WCAG Contrast checker pour Firefox](https://addons.mozilla.org/fr/firefox/addon/wcag-contrast-checker/) : extension Firefox qui permet un contrôle automatique des contrastes de couleurs des textes d’un document ;
-- [WCAG Contrast checker pour Chrome](https://chromewebstore.google.com/detail/wcag-color-contrast-check/plnahcmalebffmaghcpcmpaciebdhgdf) :  même extension que la précédente pour Chrome ;
+- [WCAG Contrast checker pour Chrome](https://chromewebstore.google.com/detail/wcag-color-contrast-check/plnahcmalebffmaghcpcmpaciebdhgdf) : même extension que la précédente pour Chrome ;
 - [Color Contrast Analyser](https://developer.paciellogroup.com/resources/contrastanalyser/) : Application Windows ou Mac qui permet de contrôler des contrastes de couleurs.
 
 La vérification de l’arborescence du document et de la hiérarchie des titres dispose d’une extension très utile :

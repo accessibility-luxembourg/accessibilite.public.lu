@@ -1,8 +1,8 @@
 ###### iOS et Android
 
-1. Repérer dans l’écran les médias temporels synchronisés (pré-enregistrés ou en direct) avec une piste de sous-titres, d’audiodescription ou de sous-titres parlés .
+1. Repérer dans l’écran les médias temporels synchronisés (pré-enregistrés ou en direct) avec une piste de sous-titres, d’audiodescription ou de sous-titres parlés.
 2. Pour chacun, vérifier : 
-	-  qu’il est possible d’activer et désactiver chacune des fonctionnalités sans étape supplémentaire par rapport au contrôle du volume (si le lecteur multimédia ne dispose d’aucun contrôle de volume, ce sont les autres [fonctionnalités principales](#fonctionnalites-principales-d-un-media-temporel) qui sont à prendre en référence) ;
+	- qu’il est possible d’activer et désactiver chacune des fonctionnalités sans étape supplémentaire par rapport au contrôle du volume (si le lecteur multimédia ne dispose d’aucun contrôle de volume, ce sont les autres [fonctionnalités principales](#fonctionnalites-principales-d-un-media-temporel) qui sont à prendre en référence) ;
 	- que l’activation et la désactivation peuvent être réalisées en une action unique. 
 3. Si c’est le cas, **le test est validé**.
 

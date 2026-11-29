@@ -6,7 +6,7 @@ title: Média temporel (type son, vidéo et synchronisé)
 - Média temporel seulement vidéo : images ou photos en mouvement ou en séquence.
 - Média temporel synchronisé : flux audio ou vidéo synchronisé avec un autre format pour présenter de l’information et/ou comportant des composants temporels interactifs. 
 
-Un média temporel peut être consulté de deux manières différentes :
+Un média temporel peut être consulté de deux manières différentes :
 
 - fichier à télécharger consultable avec un logiciel externe à la page web ;
 - contenu embarqué dans la page web et consultable dans la page web via :

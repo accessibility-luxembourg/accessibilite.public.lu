@@ -8,7 +8,7 @@ La méthode technique du RAAM couvre uniquement les applications mobiles, les si
 
 Il comporte [XX @@TODO] critères de contrôle. 
 
-Ce référentiel propose un cadre opérationnel de vérification de la conformité aux exigences d’accessibilité. Dès lors, elle permet de vérifier qu’une application mobile est conforme aux critères décrits dans la [norme européenne EN 301 549 (.pdf)](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/04.01.01_60/en_301549v040101p.pdf) pour les sections suivantes&nbsp;: 
+Ce référentiel propose un cadre opérationnel de vérification de la conformité aux exigences d’accessibilité. Dès lors, elle permet de vérifier qu’une application mobile est conforme aux critères décrits dans la [norme européenne EN 301 549 (.pdf)](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/04.01.01_60/en_301549v040101p.pdf) pour les sections suivantes&nbsp;: 
 
 - 5 *Generic requirements*{lang=en}
 - 6 *ICT supporting real-time bidirectional communication*{lang=en}
@@ -17,12 +17,12 @@ Ce référentiel propose un cadre opérationnel de vérification de la conformit
 - 11 *Non-web Software*{lang=en}
 - 12 *Information about products and services*{lang=en}
 
-D’autres critères spécifiques de la norme européenne liés à des éléments particuliers ne sont pas transposés dans le présent référentiel. Les entités concernées doivent se référer directement à la norme européenne EN 301 549 V4.1.1 : 
+D’autres critères spécifiques de la norme européenne liés à des éléments particuliers ne sont pas transposés dans le présent référentiel. Les entités concernées doivent se référer directement à la norme européenne EN 301 549 V4.1.1 : 
 
-- Les guides électroniques des programmes (GEP) sont concernés par 2 critères (12.4 <span lang="en">Electronic program guides</span> et 12.5 <span lang="en">Electronic program guides display</span>) ;
+- Les guides électroniques des programmes (GEP) sont concernés par 2 critères (12.4 <span lang="en">Electronic program guides</span> et 12.5 <span lang="en">Electronic program guides display</span>) ;
 - Les services de relais ou d’urgence (section 12 <span lang="en">ICT providing relay or emergency service access</span>).
 
-Les critères de la section 11.5 (<span lang="en">Interoperability with keyboards and assistive technology</span>) ne sont pas représentés directement dans le référentiel parce que leurs exigences recouvrent des critères déjà existants : 
+Les critères de la section 11.5 (<span lang="en">Interoperability with keyboards and assistive technology</span>) ne sont pas représentés directement dans le référentiel parce que leurs exigences recouvrent des critères déjà existants : 
 
 - 11.5.2.5 *Object information*{lang=en} : les exigences sont testées dans le critère 11.1.3.1 (*Info and relationships*{lang=en}) et le critère 11.4.1.2 (*Name, role, value*{lang=en}).
 - 11.5.2.6 *Row, column, and headers*{lang=en} : les exigences sont testées dans le critère 11.1.3.1 (*Info and relationships*{lang=en}).
@@ -45,7 +45,7 @@ En cas de défaut constaté sur ce référentiel, vous pouvez créer un ticket d
 
 ### Concernant les niveaux des critères
 
-WCAG propose une classification des critères en 3 niveaux : A, AA ou AAA. L’affectation d’un critère à l’un ou l’autre des niveaux dépend d’[un certain nombre d’éléments documentés par le groupe de travail des WCAG](https://www.w3.org/WAI/WCAG22/Understanding/conformance#levels) et permet de jauger notamment de sa criticité. Ainsi, les critères associés à un niveau A sont réputés être les plus critiques pour les utilisateurs. 
+WCAG propose une classification des critères en 3 niveaux : A, AA ou AAA. L’affectation d’un critère à l’un ou l’autre des niveaux dépend d’[un certain nombre d’éléments documentés par le groupe de travail des WCAG](https://www.w3.org/WAI/WCAG22/Understanding/conformance#levels) et permet de jauger notamment de sa criticité. Ainsi, les critères associés à un niveau A sont réputés être les plus critiques pour les utilisateurs. 
 
 La norme européenne EN 301 549 intègre les critères WCAG de niveau A et AA, mais ne les affiche jamais dans le document officiel.
 
