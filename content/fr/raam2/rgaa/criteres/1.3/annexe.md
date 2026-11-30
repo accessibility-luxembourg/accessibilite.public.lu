@@ -8,4 +8,4 @@ APPT: 1.1.1
 
 Le critère ne s’applique pas lorsque l’élément graphique est utilisé comme [CAPTCHA](#captcha) ou comme [élément graphique de test](#element-graphique-de-test), c’est-à-dire qu’il n’est pas possible de donner un nom accessible pertinent sans détruire l’objet du CAPTCHA ou du test.
 
-Note : le cas des CAPTCHA et des éléments graphiques tests est traité de manière spécifique par le {% crit 1.4 %}.
+**Note :** le cas des CAPTCHA et des éléments graphiques tests est traité de manière spécifique par le {% crit 1.4 %}.

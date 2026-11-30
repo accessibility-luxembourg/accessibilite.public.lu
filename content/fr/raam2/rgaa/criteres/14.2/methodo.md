@@ -7,4 +7,4 @@
 1. Pour une documentation fournie dans une application mobile, vérifier qu’elle respecte les critères du RAAM.
 1. Si c’est le cas, **le critère est validé**.
 
-Note : la documentation sera considérée non conforme dès qu’une erreur sera identifiée au regard des critères cibles, et ce, même si l’erreur fait partie des éléments de gabarits (menu, pied de page) et non pas uniquement du contenu de la documentation isolée.
+**Note :** la documentation sera considérée non conforme dès qu’une erreur sera identifiée au regard des critères cibles, et ce, même si l’erreur fait partie des éléments de gabarits (menu, pied de page) et non pas uniquement du contenu de la documentation isolée.

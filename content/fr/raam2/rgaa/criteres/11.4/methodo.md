@@ -6,4 +6,4 @@
 	- ou que la surface cumulée est inférieure à 21 824 pixels.
 1. Si c’est le cas, **le critère est validé**.
 
-Note : l’outil [PEAT](https://trace.umd.edu/peat/) permet d’analyser les vidéos au format .avi.
+**Note :** l’outil [PEAT](https://trace.umd.edu/peat/) permet d’analyser les vidéos au format .avi.

@@ -22,6 +22,6 @@
 1. Pour chacune, vérifier leur application dans l’écran.
 1. Si c’est le cas, **le critère est validé**.
 
-Note : les paramètres d’accessibilité des plateformes sont variables d’un système à l’autre, d’une version à l’autre. Des exemples sont fournis dans la méthodologie, mais ils peuvent ne pas s’appliquer aux terminaux utilisés pour réaliser les tests qui peuvent, à l’inverse, disposer de paramètres non listés, qu’il sera nécessaire de tester.
+**Note :** les paramètres d’accessibilité des plateformes sont variables d’un système à l’autre, d’une version à l’autre. Des exemples sont fournis dans la méthodologie, mais ils peuvent ne pas s’appliquer aux terminaux utilisés pour réaliser les tests qui peuvent, à l’inverse, disposer de paramètres non listés, qu’il sera nécessaire de tester.
 
 Si un seul des paramètres testés échoue, le critère est non conforme.
