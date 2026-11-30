@@ -1,3 +1,3 @@
 ---
-title: Dans chaque écran, chaque document bureautique est-il compatible avec l’accessibilité (hors cas particuliers) ?
+title: Dans chaque écran, pour chaque [contenu cryptique](#contenu-cryptique) (art ASCII, émoticône, syntaxe cryptique) ayant une alternative, cette alternative est-elle pertinente ?
 ---
