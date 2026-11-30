@@ -6,4 +6,4 @@ Menu virtuel fourni par les technologies d’assistance aux utilisateurs afin d�
 
 Par exemple :
 - Le rotor de VoiceOver sur iOS ;
-- Le menu des commandes de lecture de Talkback sur Android.
+- Le menu des commandes de lecture de TalkBack sur Android.

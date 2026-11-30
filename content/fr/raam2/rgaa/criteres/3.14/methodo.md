@@ -5,6 +5,6 @@
 	- activer la piste ;
 	- vérifier que les sous-titres parlés correspondent aux sous-titres affichés.
 1. Sinon :
-	- rechercher la présence d’un [média alternatif](#contenu-alternatif) dont la bande son contient les sous-titres parlés ;
+	- rechercher la présence d’un [média alternatif](#contenu-alternatif) dont la bande-son contient les sous-titres parlés ;
 	- vérifier que les sous-titres parlés correspondent aux sous-titres affichés.
 1. Si c’est le cas, **le critère est validé**.

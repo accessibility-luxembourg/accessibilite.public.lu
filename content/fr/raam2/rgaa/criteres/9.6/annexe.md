@@ -5,6 +5,6 @@ APPT: 1.3.1
 RAAM1.1: 9.6.1
 ---
 
-##### Notes techniques 
+#### Notes techniques 
 
 Lorsque le formulaire est constitué d’un seul bloc d’informations de même nature (l’identité et l’adresse de l’utilisateur, par exemple) ou d’un champ unique (un moteur de recherche, par exemple), le regroupement des champs n’est pas obligatoire.
