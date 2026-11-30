@@ -8,7 +8,7 @@ La méthode technique du RAAM couvre uniquement les applications mobiles, les si
 
 Il comporte [XX @@TODO] critères de contrôle. 
 
-Ce référentiel propose un cadre opérationnel de vérification de la conformité aux exigences d’accessibilité. Dès lors, elle permet de vérifier qu’une application mobile est conforme aux critères décrits dans la [norme européenne EN 301 549 (.pdf)](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/04.01.01_60/en_301549v040101p.pdf) pour les sections suivantes&nbsp;: 
+Ce référentiel propose un cadre opérationnel de vérification de la conformité aux exigences d’accessibilité. Dès lors, il permet de vérifier qu’une application mobile est conforme aux critères décrits dans la [norme européenne EN 301 549 (.pdf)](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/04.01.01_60/en_301549v040101p.pdf) pour les sections suivantes&nbsp;: 
 
 - 5 *Generic requirements*{lang=en}
 - 6 *ICT supporting real-time bidirectional communication*{lang=en}
@@ -58,6 +58,7 @@ Ainsi, bien que la norme n’en définisse pas pour les critères hors WCAG, il 
 ### Sommaire
 
 - [Critères et tests](criteres.md)
+- [Critères et tests suivant les critères de la norme européenne](criteres-en.md)
 - [Glossaire](glossaire.md)
 - [Méthodologie de test](methodo-test.md)
 - [Environnement de test](environnement.md)

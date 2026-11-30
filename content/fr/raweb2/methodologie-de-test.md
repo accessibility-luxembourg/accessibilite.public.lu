@@ -8,11 +8,11 @@ eleventyNavigation:
   order: 3
 ---
 
-Ce document a été établi dans le cadre des ressources venant accompagner la prise en main de la version 1 du référentiel d’évaluation de l’accessibilité web (RAWeb).
+Ce document a été établi dans le cadre des ressources venant accompagner la prise en main de la version 2 du référentiel d’évaluation de l’accessibilité web (RAWeb).
 
 Il est destiné à toute personne soucieuse de vérifier la conformité d’un contenu web au RAWeb. Il s’agit d’une méthodologie de tests documentant les étapes permettant de vérifier si un critère du RAWeb est conforme ou non. Cette méthodologie est donc à utiliser en complément du référentiel technique du RAWeb et ne peut être utilisée seule. Elle ne dispense donc pas d’une lecture approfondie du référentiel technique, ni d’une formation au RAWeb.
 
-Pour chacun des tests d’un critère correspond une procédure de test. La mise en œuvre de cette procédure peut recourir parfois l’usage d’outils spécifiques, autrement un navigateur suffit pour effectuer la majorité des tests.
+Pour chacun des tests d’un critère correspond une procédure de vérifications. La mise en œuvre de cette procédure peut recourir parfois l’usage d’outils spécifiques, autrement un navigateur suffit pour effectuer la majorité des vérifications.
 Une liste d’outils est aussi proposée pour aider à la réalisation des tests. Ils ont été retenus à la fois parce qu’ils sont fréquemment utilisés par les experts du métier et parce qu’ils facilitent la recherche de certains résultats.
 
 <div class="fr-callout"><p class="fr-text--lg">
@@ -220,7 +220,7 @@ D’autres outils sont disponibles pour aider à la recherche des éléments de 
 
 Les barres d’outils suivantes sont des extensions de navigateur qui vont faciliter le repérage visuel de certains éléments dans un document :
 
-- [Web Developer Toolbar pour Firefox](https://addons.mozilla.org/fr/firefox/addon/web-developer/) : barre d’outils pour les développeurs qui peut aider à retrouver visuellement certains éléments dans un document pour en contrôler l’accessibilité ;
+- [Web Developer Toolbar pour Firefox](https://addons.mozilla.org/fr/firefox/addon/web-developer/) : barre d’outils pour les développeurs qui peut aider à retrouver visuellement certains éléments dans une page web pour en contrôler l’accessibilité ;
 - [Web Developer Toolbar pour Chrome](https://chrome.google.com/webstore/detail/web-developer/bfbameneiokkgbdmiekhjnmfkcnldhhm?hl=fr) : la même barre d’outils que précédemment, pour Chrome.
 
 Au-delà de la simple barre d’outil, d’autres outils fournissent une analyse complète du document en signalant visuellement sur la page les erreurs d’accessibilité ou à l’inverse les éléments qui lui sont bénéfiques. Des filtres permettent alors souvent de n’afficher que certains de ces aspects. C’est ce que propose Wave, une solution disponible à la fois [en ligne](http://wave.webaim.org) et comme [extension de navigateur](https://wave.webaim.org/extension/).
