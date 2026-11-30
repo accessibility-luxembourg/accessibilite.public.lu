@@ -10,4 +10,4 @@ Note 1 : pour une image CAPTCHA ou une image-test, le nom accessible décrit se
 
 Note 2 : pour un groupe d’éléments graphiques, par exemple un système de vote constitué de plusieurs images d’étoile, il est fortement conseillé d’utiliser le premier élément du groupe pour donner un nom accessible cohérent au groupe. Les autres éléments graphiques du groupe sont considérés comme des éléments décoratifs.
 
-Pour les liens constitués uniquement d’éléments graphiques, le nom accessible doit permettre de comprendre la fonction et la destination du lien ; ce cas est traité dans la thématique des composants interactifs.
+Pour les liens constitués uniquement d’éléments graphiques, le nom accessible doit permettre de comprendre la fonction et la destination du lien ; ce cas est traité dans la thématique « Composants d’interface ».

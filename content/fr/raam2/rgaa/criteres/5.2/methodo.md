@@ -1,12 +1,12 @@
 ###### iOS avec VoiceOver
 
 1. Activer le **lecteur d’écran**.
-1. Repérer dans l’écran les composants d’interface (par exemple, bouton, lien) qui ont un intitulé visible et un nom accessible (excepté les champs de formulaires, évalués dans une thématique dédiée).
+1. Repérer dans l’écran les composants d’interface (par exemple, bouton, lien) qui ont un intitulé visible et un nom accessible (excepté les champs de formulaire, évalués dans une thématique dédiée).
 1. Accéder à chaque composant en utilisant les gestes du lecteur d’écran.
 1. Pour chaque composant d’interface, vérifier que le nom accessible reprend au moins l’intitulé visible.
 1. Si c’est le cas, **le critère est validé**.
 
-###### iOS Avec **Accessibility Inspector**{lang=en}
+###### iOS avec **Accessibility Inspector**{lang=en}
 
 1. Connecter le terminal mobile iOS à l’ordinateur avec macOS.
 1. Activer le logiciel **Accessibility Inspector**{lang=en}.
@@ -15,7 +15,7 @@
 1. Pour chacun, vérifier que le nom accessible (paramètre « Label ») reprend au moins l’intitulé visible. 
 1. Si c’est le cas, **le critère est validé**.
 
-###### iOS Avec le contrôle vocal
+###### iOS avec le contrôle vocal
 
 1. Activer le contrôle vocal : *Réglages > Accessibilité > Contrôle vocal*.
 1. Afficher les libellés des composants interactifs : depuis l’écran de paramètres du contrôle vocal, atteindre le bouton « Superposition » et l’activer, puis choisir « Noms des éléments ».
@@ -25,14 +25,14 @@ Ce qu’il faut savoir : seuls les éléments qui ont des rôles interactifs re
 
 Procédure : 
 
-1. Repérer dans l’écran les composants d’interface (par exemple, bouton, lien) qui ont un intitulé visible et un nom accessible (excepté les champs de formulaires, évalués dans une thématique dédiée).
+1. Repérer dans l’écran les composants d’interface (par exemple, bouton, lien) qui ont un intitulé visible et un nom accessible (excepté les champs de formulaire, évalués dans une thématique dédiée).
 1. Pour chaque composant d’interface, vérifier que le nom accessible donné par l’infobulle grise du contrôle vocal reprend au moins l’intitulé visible.
 1. Si c’est le cas, **le critère est validé**.
 
 ###### Android
 
 1. Activer le **lecteur d’écran**.
-1. Repérer dans l’écran les composants d’interface (par exemple, bouton, lien) qui ont un intitulé visible et un nom accessible (excepté les champs de formulaires, évalués dans une thématique dédiée).
+1. Repérer dans l’écran les composants d’interface (par exemple, bouton, lien) qui ont un intitulé visible et un nom accessible (excepté les champs de formulaire, évalués dans une thématique dédiée).
 1. Accéder à chaque composant en utilisant les gestes du lecteur d’écran.
 1. Pour chaque composant d’interface, vérifier que le nom accessible reprend au moins l’intitulé visible.
 1. Si c’est le cas, **le critère est validé**.

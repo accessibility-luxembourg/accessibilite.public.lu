@@ -11,6 +11,6 @@ Les données personnelles concernant l’utilisateur dans un formulaire peuvent 
 - l’adresse postale ;
 - le code postal ; 
 - le numéro de téléphone ; 
-- les codes de carte bleue ; 
+- les codes de carte bancaire ; 
 - la date d’anniversaire ; 
 - l’URL d’une page web présentant l’utilisateur ou l’organisation que représente la personne.

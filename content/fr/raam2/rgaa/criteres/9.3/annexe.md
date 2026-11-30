@@ -6,4 +6,4 @@ APPT: 2.4.6
 
 #### Notes techniques
 
-Les erreurs relatives à des images porteuses d’informations contenues dans des noms accessibles de champs de formulaires sont à évaluer dans la thématique « Formulaires ».
+Les erreurs relatives à des images porteuses d’informations contenues dans des noms accessibles de champs de formulaire sont à évaluer dans la thématique « Formulaires ».

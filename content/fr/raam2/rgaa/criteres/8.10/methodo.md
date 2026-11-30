@@ -15,7 +15,7 @@
 	- ou qu’elle concerne une cible avec une taille réduite (inférieure à 24 px sur 24 px) positionnée de telle sorte que si un cercle de 24 pixels CSS de diamètre est centré sur la [boîte de délimitation](#boite-de-delimitation), le cercle ne croise aucune autre cible ni le cercle d’une autre cible de taille réduite.
 1. Si l’application embarque des vues web : 
 	1. Connecter le terminal à l’ordinateur en USB ([débogage distant](../methodo-test.html#)).
-	1. Si l’application autorise le debogage distant, sur l’ordinateur, depuis Safari, accéder à la vue web (depuis le menu <em>Développement</em> le terminal doit apparaître avec la liste des vues disponibles à l’inspection).
+	1. Si l’application autorise le débogage distant, sur l’ordinateur, depuis Safari, accéder à la vue web (depuis le menu <em>Développement</em> le terminal doit apparaître avec la liste des vues disponibles à l’inspection).
 	1. Utiliser le pointeur de l’inspecteur pour viser chacune des cibles interactives et identifier sa taille en pixels. 
 	1. Vérifier : 
 		- que la taille de la cible est d’au moins 24 par 24 pixels CSS ; 

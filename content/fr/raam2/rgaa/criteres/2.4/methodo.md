@@ -16,7 +16,7 @@
 	2. Évaluer les éléments graphiques qui identifient le mécanisme sur les mêmes principes que les étapes précédentes et, vérifier que le rapport de contraste entre les couleurs identifiées est de 3:1 au moins.
 1. Si c’est le cas, **le critère est validé**.
 
-Note : Il est possible d’utiliser l’application **[Accessibility Inspector](methodo-test.md#applications-de-tests)**{lang=en} disponible sur macOS pour réaliser une évaluation rapide des contrastes des écrans. Le logiciel dispose d’une fonctionnalité « Audit » qui permet de faire des tests automatiques de certains éléments textes et graphiques des écrans. Cette fonctionnalité ne détecte pas l’ensemble des défauts de contraste, des tests complémentaires suivant la méthodologie décrite ci-avant seront nécessaires.
+Note : il est possible d’utiliser l’application **[Accessibility Inspector](methodo-test.md#applications-de-tests)**{lang=en} disponible sur macOS pour réaliser une évaluation rapide des contrastes des écrans. Le logiciel dispose d’une fonctionnalité « Audit » qui permet de faire des tests automatiques de certains éléments textes et graphiques des écrans. Cette fonctionnalité ne détecte pas l’ensemble des défauts de contraste, des tests complémentaires suivant la méthodologie décrite ci-avant seront nécessaires.
 
 ###### Android
 
@@ -36,4 +36,4 @@ Note : Il est possible d’utiliser l’application **[Accessibility Inspector]
 	2. Évaluer les éléments graphiques qui identifient le mécanisme sur les mêmes principes que les étapes précédentes et, vérifier que le rapport de contraste entre les couleurs identifiées est de 3:1 au moins.
 1. Si c’est le cas, **le critère est validé**.
 
-Note : Il est possible d’utiliser l’application **[Accessibility Scanner](methodo-test.md#applications-de-tests)** pour réaliser une évaluation rapide des contrastes des écrans. L’application ne détecte pas l’ensemble des défauts de contrastes, des tests complémentaires suivant la méthodologie décrite ci-avant seront nécessaires.
+Note : il est possible d’utiliser l’application **[Accessibility Scanner](methodo-test.md#applications-de-tests)** pour réaliser une évaluation rapide des contrastes des écrans. L’application ne détecte pas l’ensemble des défauts de contrastes, des tests complémentaires suivant la méthodologie décrite ci-avant seront nécessaires.

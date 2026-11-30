@@ -74,7 +74,7 @@ Les écrans sont ensuite testés au regard des critères applicables. Ces tests 
   * si l’écran fait partie d’un processus (faire une déclaration, participer à une consultation publique, prendre un rendez-vous), un critère est validé pour un écran du processus uniquement s’il est validé pour tous les écrans du processus.
 
 Certains critères ou thématiques sont applicables à l’ensemble de l’application et non à un écran particulier, il n’est donc pas nécessaire de les évaluer sur tous les écrans de l’échantillon. Dans ce cas, ils peuvent par exemple être évalués sur un seul écran de l’échantillon et être considérés comme non applicables sur tous les autres écrans. Cette méthodologie permettant de rapporter les résultats de l’évaluation de ces critères est bien entendu optionnelle. Quelle que soit la méthodologie choisie, il n’y aura pas d’impact sur le taux de conformité global de l’application. C’est notamment le cas pour les critères et thématiques suivantes&nbsp;:
-  * La thématique &laquo;&nbsp;12. Information sur les produits et service&nbsp;&raquo; 
+  * La thématique &laquo;&nbsp;12. Information sur les produits et services&nbsp;&raquo; 
   * La thématique &laquo;&nbsp;14. Services d’assistance&nbsp;&raquo;
 
 #### Taux de conformité à la norme
@@ -352,7 +352,7 @@ Si lors des évaluations, la taille de certains textes n’est pas évidente (pa
 		- dans &laquo;&nbsp;Aperçu&nbsp;&raquo; la valeur s’affiche juste à côté de la sélection, la hauteur est la seconde valeur&nbsp;;
 		- dans &laquo;&nbsp;Paint&nbsp;&raquo; les valeurs s’affichent dans la barre d’état en bas de la fenêtre du logiciel, la hauteur est la seconde valeur.
 
-#### Web view (vues web) : debogage distant USB
+#### Web view (vues web) : débogage distant USB
 
 Lorsque des web views sont intégrées dans les applications, il peut être utile d’avoir directement accès au code afin de réaliser certains tests. Nous renvoyons vers les documentations des éditeurs.
 

@@ -1,6 +1,6 @@
 ###### iOS et Android 
 
-1. Repérer dans l’écran, les champs de formulaires obligatoires.
+1. Repérer dans l’écran, les champs de formulaire obligatoires.
 1. Pour chaque champ de formulaire, vérifier qu’avant sa saisie :
 	- soit une indication de champ obligatoire ou facultatif est visible et permet d’identifier nommément le champ concerné ;
 	- soit une indication de champ obligatoire ou facultatif est visible et visuellement accolée au champ avant sa saisie.

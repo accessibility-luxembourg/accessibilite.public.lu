@@ -13,4 +13,4 @@ Le nom accessible d’un bouton informe sur l’action qui résulte de son activ
 
 Référence : <span lang="en">[Accessible name and description calculation](https://www.w3.org/TR/html-aam-1.0/#accessible-name-and-description-computation)</span>.
 
-Lorsqu’un bouton est un élément d’un formulaire, son nom accessible est évalué dans la thématique des formulaires. Dans tous les autres cas, il est évalué dans la thématique des composants interactifs.
+Lorsqu’un bouton est un élément d’un formulaire, son nom accessible est évalué dans la thématique « Formulaires ». Dans tous les autres cas, il est évalué dans la thématique « Composants d’interface ».
