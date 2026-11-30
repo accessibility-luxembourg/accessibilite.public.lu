@@ -16,4 +16,4 @@ Pour une authentification qui repose sur un appareil tiers (authentification à 
 
 ##### Note 2
 
-Ce critère concerne les différentes étapes des processus d’authentification à un compte existant. Le critère n’évalue pas les étapes de création d’un nom d’utilisateur ou d’initialisation d’un compte. Par contre, les étapes de récupération d’e-mail et de mot de passe font partie du processus d’authentification.
+Ce critère concerne les différentes étapes des processus d’authentification à un compte existant. Le critère n’évalue pas les étapes de création d’un nom d’utilisateur ou d’initialisation d’un compte. Par contre, les étapes de récupération d’adresse de courriel et de mot de passe font partie du processus d’authentification.

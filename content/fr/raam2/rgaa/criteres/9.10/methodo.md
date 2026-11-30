@@ -4,7 +4,7 @@
 1. Pour chaque champ de formulaire, vérifier qu’avant sa saisie :
 	- soit une indication de champ obligatoire ou facultatif est visible et permet d’identifier nommément le champ concerné ;
 	- soit une indication de champ obligatoire ou facultatif est visible et visuellement accolée au champ avant sa saisie.
-1. Remplir les champs de formulaire avec des valeurs susceptibles de provoquer des erreurs de saisies (entrer une adresse e-mail mal formée par exemple).
+1. Remplir les champs de formulaire avec des valeurs susceptibles de provoquer des erreurs de saisies (entrer une adresse de courriel mal formée par exemple).
 1. Valider le formulaire.
 1. Pour chaque champ de formulaire qui possède un contrôle du format ou du type de données, vérifier que cette information :
 	- est indiquée avant la saisie ;

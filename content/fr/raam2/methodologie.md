@@ -236,8 +236,8 @@ Un guide vous permet de configurer pas à pas votre clavier externe en définiss
 
 Une fois la première étape de configuration terminée (avec le guide de configuration), il sera nécessaire de paramétrer d’autres touches de navigation :
 
-* <em lang="en">Switch Access</em> &gt; <em>Paramètres</em> &gt; <em>Attribuer des commutateurs pour la recherche</em> : Associer le paramètre _Passer à l’option précédente_ avec une touche ou combinaison de touches (nous vous recommandons <kbd>Shift + Tab</kbd>)
-* <em lang="en">Switch Access</em> &gt; <em>Paramètres</em> &gt; <em>Attribuer des commutateurs à des actions</em> : Associer le paramètre <em>Retour</em> avec une touche ou combinaison de touches (nous vous recommandons <kbd>ESC</kbd>)
+* <em lang="en">Switch Access</em> &gt; <em>Paramètres</em> &gt; <em>Attribuer des commutateurs pour la recherche</em> : Associer le paramètre _Passer à l’option précédente_ avec une touche ou combinaison de touches (nous vous recommandons <kbd>Maj</kbd>+<kbd>Tab</kbd>)
+* <em lang="en">Switch Access</em> &gt; <em>Paramètres</em> &gt; <em>Attribuer des commutateurs à des actions</em> : Associer le paramètre <em>Retour</em> avec une touche ou combinaison de touches (nous vous recommandons <kbd>Échap</kbd>)
 
 #### Applications de tests
 

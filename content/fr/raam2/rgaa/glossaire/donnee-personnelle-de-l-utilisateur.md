@@ -7,7 +7,7 @@ Les données personnelles concernant l’utilisateur dans un formulaire peuvent 
 - le nom ; 
 - le prénom ;
 - le mot de passe ;
-- l’adresse *e-mail*{lang=en} ;
+- l’adresse de courriel ;
 - l’adresse postale ;
 - le code postal ; 
 - le numéro de téléphone ; 
