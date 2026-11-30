@@ -17,7 +17,7 @@
 ###### Android
 
 1. Repérer dans l’écran les mots ou ensembles de mots, les textes, les éléments graphiques porteurs d’information et les médias temporels dont la mise en couleur est porteuse d’information.
-1. Pour chacun, vérifier qu’il existe un autre moyen visuel de récupérer cette information : présence d’une icône ou d’un effet graphique de forme ou de position, un effet typographique, etc.).
+1. Pour chacun, vérifier qu’il existe un autre moyen visuel de récupérer cette information : présence d’une icône ou d’un effet graphique de forme ou de position, un effet typographique, etc.
 1. Repérer dans l’écran les composants d’interface (liens, boutons) avec du texte intégrés dans un environnement de texte (dans une phrase par exemple), signalés uniquement par la couleur (sans autre mise en forme qui les distingue du reste du texte dans lequel ils sont intégrés).
 	1. Connecter un **clavier externe** (et [paramétrer la navigation au clavier](methodo-test.md#clavier-externe)).
 	1. Pour chacun, vérifier que la visibilité du focus telle que définie au niveau du système est préservée sur ces éléments.

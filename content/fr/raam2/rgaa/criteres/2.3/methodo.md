@@ -30,7 +30,7 @@ Note : Il est possible d’utiliser l’application **[Accessibility Inspector]
 	- Pour les textes dont la taille est de moins de 24 px sans effet de graisse, ou de moins de 18,5 px avec effet de graisse, que la valeur de contraste est de 4,5:1, au moins ; 
 	- Pour les textes dont la taille est de 24 px ou plus sans effet de graisse, ou de 18,5 px ou plus avec effet de graisse, que la valeur de contraste est de 3:1 au moins.
 1. Si un [mécanisme de remplacement permettant d’afficher l’application avec un rapport de contraste suffisant](#mecanisme-qui-permet-d-afficher-un-rapport-de-contraste-conforme) est disponible et qu’il est identifié par du texte : 
-	1. Désactiver le mécanisme (pour afficher l’écran avec les contrastes en défaut.
+	1. Désactiver le mécanisme (pour afficher l’écran avec les contrastes en défaut).
 	2. Évaluer les textes qui identifient le mécanisme sur les mêmes principes que les étapes précédentes et vérifier :
 		- Pour les textes dont la taille est de moins de 24 px sans effet de graisse, ou de moins de 18,5 px avec effet de graisse, que la valeur de contraste est de 4,5:1, au moins ; 
 		- Pour les textes dont la taille est de 24 px ou plus sans effet de graisse, ou de 18,5 px ou plus avec effet de graisse, que la valeur de contraste est de 3:1 au moins.

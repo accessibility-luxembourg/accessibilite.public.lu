@@ -14,7 +14,7 @@
 
 1. Rechercher les fonctionnalités d’accessibilité documentées de la plateforme : 
 	- dans une documentation dédiée ; 
-	- ou depuis la liste des paramètres d’accessibilité personnalisables, directement dans les préférences <em>Préférences > Accessibilité</em>.
+	- ou depuis la liste des paramètres d’accessibilité personnalisables, directement dans <em>Préférences > Accessibilité</em>.
 1. Activer chacune des fonctionnalités disponibles. Par exemple : 
 	- Texte en gras (<em>Préférences > Accessibilité > Taille et affichage du texte</em>) ;
 	- Texte avec contraste élevé (<em>Préférences > Accessibilité > Taille et affichage du texte</em>,) ;
