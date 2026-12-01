@@ -6,7 +6,7 @@
 1. Repérer dans l’écran les composants d’interface (liens, boutons) avec du texte intégrés dans un environnement de texte (dans une phrase par exemple), signalé uniquement par la couleur (sans autre mise en forme qui les distingue du reste du texte dans lequel ils sont intégrés).
 	1. Connecter un **clavier externe** (et [paramétrer la navigation au clavier](methodo-test.md#clavier-externe)).
 	1. Pour chacun, vérifier que la visibilité du focus telle que définie au niveau du système est préservée sur ces éléments.
-	1. Sinon, Activer le logiciel **Colour Contrast Analyser**{lang=en} sur l’ordinateur et capturer les couleurs du texte environnant et du composant interactif sur le terminal mobile, soit :  
+	1. Sinon, activer le logiciel **Colour Contrast Analyser**{lang=en} sur l’ordinateur et capturer les couleurs du texte environnant et du composant interactif sur le terminal mobile, soit :  
 		- en [diffusant l’écran du terminal mobile sur l’ordinateur](methodo-test.md#diffuser-l-ecran-du-terminal-mobile) ;
 		- en réalisant des [captures d’écran](methodo-test.md#realiser-des-captures-d-ecran) des éléments à évaluer (et en les important sur l’ordinateur).
 	1. Vérifier que le contraste entre la couleur de police du composant et la couleur de police du texte environnant est de 3:1, au moins.
