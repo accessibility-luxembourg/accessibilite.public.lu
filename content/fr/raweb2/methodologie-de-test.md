@@ -8,11 +8,12 @@ eleventyNavigation:
   order: 3
 ---
 
-Ce document a été établi dans le cadre des ressources venant accompagner la prise en main de la version 2 du référentiel d’évaluation de l’accessibilité web (RAWeb).
+Ce document a été établi dans le cadre des ressources venant accompagner la prise en main du référentiel d’évaluation de l’accessibilité web (RAWeb).
 
 Il est destiné à toute personne soucieuse de vérifier la conformité d’un contenu web au RAWeb. Il s’agit d’une méthodologie de tests documentant les étapes permettant de vérifier si un critère du RAWeb est conforme ou non. Cette méthodologie est donc à utiliser en complément du référentiel technique du RAWeb et ne peut être utilisée seule. Elle ne dispense donc pas d’une lecture approfondie du référentiel technique, ni d’une formation au RAWeb.
 
-Pour chacun des tests d’un critère correspond une procédure de vérifications. La mise en œuvre de cette procédure peut recourir parfois l’usage d’outils spécifiques, autrement un navigateur suffit pour effectuer la majorité des vérifications.
+À chacun des tests d’un critère correspond une méthodologie de tests. La mise en œuvre de cette méthodologie peut recourir parfois à l’usage d’outils spécifiques, autrement un navigateur suffit pour effectuer la majorité des tests.
+
 Une liste d’outils est aussi proposée pour aider à la réalisation des tests. Ils ont été retenus à la fois parce qu’ils sont fréquemment utilisés par les experts du métier et parce qu’ils facilitent la recherche de certains résultats.
 
 <div class="fr-callout"><p class="fr-text--lg">

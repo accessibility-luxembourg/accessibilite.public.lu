@@ -58,7 +58,7 @@ Ainsi, bien que la norme n’en définisse pas pour les critères hors WCAG, il 
 ### Sommaire
 
 - [Critères et tests](criteres.md)
-- [Critères et tests suivant les critères de la norme européenne](criteres-en.md)
+- [Critères et tests suivant la structure de la norme européenne](criteres-en.md)
 - [Glossaire](glossaire.md)
 - [Méthodologie de test](methodo-test.md)
 - [Environnement de test](environnement.md)
