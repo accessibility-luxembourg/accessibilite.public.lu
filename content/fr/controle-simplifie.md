@@ -51,7 +51,7 @@ Les bonnes pratiques ne correspondant pas à proprement parler à des problèmes
 
 ##### Critères testables manuellement
 
-Voici la liste des critères à tester manuellement : 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 2.1, 3.1, 3.2, 3.3, 4.10, 4.11, 4.12, 4.13, 4.15, 4.16, 4.18, 4.19, 4.2, 4.3, 4.9, 5.5, 5.6, 6.1, 6.2, 7.4, 8.1, 8.2, 8.3, 8.4, 8.6, 8.7, 9.1, 9.2, 9.3, 10.2, 10.5, 10.7, 11.1, 11.2, 11.3, 11.4, 11.7, 11.8, 11.9, 11.11, 11.12, 11.15, 11.16, 11.19, 12.3, 12.4, 12.6, 12.7, 12.8, 13.1, 13.11, 13.3, 13.4.
+Voici la liste des critères à tester manuellement : 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 2.1, 3.1, 3.2, 3.3, 4.10, 4.11, 4.12, 4.13, 4.15, 4.16, 4.18, 4.19, 4.2, 4.3, 4.9, 5.5, 5.6, 6.1, 6.2, 7.4, 8.1, 8.2, 8.3, 8.4, 8.6, 8.7, 9.1, 9.2, 9.3, 10.2, 10.5, 10.7, 11.1, 11.2, 11.3, 11.4, 11.7, 11.8, 11.9, 11.11, 11.12, 11.15, 11.16, 11.19, 12.3, 12.4, 12.6, 12.7, 12.8, 13.1, 13.12, 13.3, 13.4.
 Ces critères sont listés sur la page [audit simplifié – critères](../raweb2/audit-simpl.html).
 Pour l’exécution des tests manuels, utiliser la méthodologie de test du RAWeb (un lien est fourni dans chaque test sur la page mentionnée précédemment).
 Si un problème d’accessibilité est détecté pendant l’audit manuel et ne correspond pas à un de ces critères, il est recommandé de mentionner ce problème dans le rapport.
