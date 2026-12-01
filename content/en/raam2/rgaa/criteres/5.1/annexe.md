@@ -13,7 +13,7 @@ Le critère ne s’applique pas aux éléments suivants :
 
 #### Notes techniques
 
-Le nom et la description accessible des liens et les champs de formulaires sont évalués différemment :
+Le nom et la description accessible des liens et les champs de formulaire sont évalués différemment :
 
 - Le nom et la description accessible des liens s’évaluent au {% crit 5.11 %}.
-- Le nom et la description accessible des champs de formulaires s’évaluent dans la thématique dédiée (« Formulaires »).
+- Le nom et la description accessible des champs de formulaire s’évaluent dans la thématique dédiée (« Formulaires »).

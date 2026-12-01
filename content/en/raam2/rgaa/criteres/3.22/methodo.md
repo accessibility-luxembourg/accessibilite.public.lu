@@ -1,6 +1,6 @@
 ###### iOS et Android
 
-1. Repérer les fonctionnalités qui permettent de transmettre, convertir ou enregistrer un média temporel synchronisé pré-enregistré ou en direct. Par exemple : envoyer un contenu vers un autre terminal ou par mail, convertir une vidéo au format .avi dans un format .mpg, enregistrer une vidéo depuis une plateforme de diffusion sur son ordinateur personnel.
+1. Repérer les fonctionnalités qui permettent de transmettre, convertir ou enregistrer un média temporel synchronisé pré-enregistré ou en direct. Par exemple : envoyer un contenu vers un autre terminal ou par courriel, convertir une vidéo au format .avi dans un format .mpg, enregistrer une vidéo depuis une plateforme de diffusion sur son ordinateur personnel.
 1. Exécuter chacune des fonctionnalités (transmettre, convertir et enregistrer).
 1. Pour chaque fonctionnalité, vérifier si l’audiodescription :
 	- est présente ; 

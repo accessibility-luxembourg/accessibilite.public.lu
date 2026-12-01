@@ -6,7 +6,7 @@
 1. Vérifier : 
 	- la présence d’une description détaillée clairement identifiable adjacente à l’élément graphique ; 
 	- ou la présence d’une fonctionnalité (un bouton, un lien) permettant d’accéder à une description détaillée.
-1. Activer le **lecteur d’écran**  : 
+1. Activer le **lecteur d’écran** : 
   - Naviguer jusqu’à la description détaillée ; 
   - Vérifier que le lecteur d’écran restitue la description détaillée.
 1. Si c’est le cas, **le critère est validé**.

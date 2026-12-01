@@ -6,4 +6,4 @@ APPT: 1.2.1
 
 #### Cas particuliers
 
-Voir les cas particuliers du {% crit 3.2 %}
+Voir les cas particuliers du {% crit 3.2 %}.

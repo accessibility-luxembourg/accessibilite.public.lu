@@ -230,6 +230,21 @@ function slugify(str) {
 }
 
 /**
+ * Slugification functions are needed to generate the ids corresponding to headings.
+ * These ids are used to be able to link to specific url fragments.
+ * As we deal with various sources, where the links already exist, we need to compute various forms of ids.
+ */
+
+/**
+ * Convert text to URL-friendly slug format
+ * @param {string} str - Input string to slugify
+ * @returns {string} slug
+ */
+function slugifyRaweb2(str) {
+    return str.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[\(\),]/g, '').replace(/«\s|\s»|\s:|`/g, '').replace(/[\s'’\/]/g, '-')
+}
+
+/**
  * DINUM-specific slugification 
  * @param {string} str - Input string to slugify
  * @returns {string} slug
@@ -483,6 +498,7 @@ module.exports = {
     slugifyDINUM,
     slugifyA42,
     slugifySC,
+    slugifyRaweb2,
     tech2URL,
     langOnWCAG,
     langOnEUNormDeprecated,

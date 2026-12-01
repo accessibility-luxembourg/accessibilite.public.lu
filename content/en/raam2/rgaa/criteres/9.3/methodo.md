@@ -7,7 +7,7 @@
 	- que l’intitulé visible, s’il est présent, est pertinent (il permet de comprendre la nature de la saisie attendue).
 1. Si c’est le cas, **le critère est validé**.
 
-###### iOS Avec le contrôle vocal
+###### iOS avec le contrôle vocal
 
 1. Activer le **contrôle vocal**.
 1. Repérer dans l’écran tous les champs de formulaire.

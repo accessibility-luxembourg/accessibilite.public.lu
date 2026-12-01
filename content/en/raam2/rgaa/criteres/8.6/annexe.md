@@ -19,7 +19,7 @@ Il arrive que du contenu ouvert par l’utilisateur masque le composant qui reç
 
 Par exemple : 
 
-- la touche `ESC` qui permet à l’utilisateur de masquer le contenu qui recouvre le composant qui a le focus du clavier ; 
+- la touche <kbd>Échap</kbd> qui permet à l’utilisateur de masquer le contenu qui recouvre le composant qui a le focus du clavier ; 
 - les flèches de navigation qui permettent de faire défiler les éléments de l’écran et rendre visible le composant qui a le focus du clavier ; 
 - ou encore l’utilisation de touches permettant de mettre au premier plan le contenu où est localisé le focus du clavier.
 
