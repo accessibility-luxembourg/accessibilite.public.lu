@@ -3,6 +3,8 @@ EN301549-V4: 9.2.5.3
 WCAG: 2.5.3
 RAWEB1.1: 
   - 7.1.3
+C-RAWEB1.1: 
+  - 7.1.3[C2]
 Techniques:
  - G208
  - G211
