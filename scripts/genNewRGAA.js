@@ -9,7 +9,7 @@ const MarkdownIt = require('markdown-it')
 const yaml = require('yaml')
 const cheerio = require('cheerio')
 const en301549 = require('en301549-links')
-const { slugify } = require('./common.js')
+const { slugify, slugifyRaweb2 } = require('./common.js')
 
 const sortObject = o => Object.keys(o).sort().reduce((r, k) => (r[k] = o[k], r), {})
 
@@ -382,7 +382,7 @@ function generateGlossary(path, criterion_label) {
 
     const GLOSSARY_SOURCE = path+"/rgaa/glossaire";
 
-      // Init JSON data
+      // Init JSON
       let jsonData = {}
 
       // criteria referencing each glossary entry
@@ -413,7 +413,13 @@ function generateGlossary(path, criterion_label) {
           if (jsonData[index] == undefined) {
             jsonData[index] = []
           }
-          const anchor = slugify(id)
+          let anchor = ''
+          if (path.includes('raweb1')) {
+            anchor = slugify(id)
+          } else {
+            anchor = slugifyRaweb2(id)
+          }
+          
           usedAnchors.add(anchor)
           const criteria = criteriaIndex[anchor] || []
           // glossary entries this definition links to (used below to compute the reverse references)

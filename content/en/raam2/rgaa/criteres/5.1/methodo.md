@@ -15,13 +15,13 @@ De plus, il n’existe pas comme pour le web de documentation technique permetta
 1. Vérifier :
 	- qu’un rôle est restitué (par exemple, bouton, zone de modification, lien) ; 
 	- que le rôle restitué est pertinent au regard de la fonctionnalité associée (par exemple, un composant qui déclenche l’ouverture d’une fenêtre modale et qui est restitué « zone de modification » a un rôle non pertinent, il devrait être identifié comme un bouton) ; 
-	- qu’un nom est restitué et que ce nom est pertinent, c’est-à-dire qu’il permet de comprendre la fonction de l’élément (excepté les liens et les champs de formulaires, évalués dans des critères dédiés) ;
+	- qu’un nom est restitué et que ce nom est pertinent, c’est-à-dire qu’il permet de comprendre la fonction de l’élément (excepté les liens et les champs de formulaire, évalués dans des critères dédiés) ;
 	- que si le composant a un état perceptible (activé, désactivé, sélectionné), cet état est restitué ;
 	- que si le composant peut changer d’état (par exemple bouton à bascule, potentiomètre), réaliser les actions nécessaires pour tester les différents états et vérifier que chaque changement d’état est correctement restitué (le passage à l’état sélectionné, l’augmentation du potentiomètre) ;
 	- que si le composant a une valeur perceptible (valeur d’un potentiomètre), cette valeur est restituée.
 1. Si c’est le cas, **le critère est validé**.
 
-###### iOS Avec **Accessibility Inspector**{lang=en}
+###### iOS avec **Accessibility Inspector**{lang=en}
 
 1. Connecter le terminal mobile iOS à l’ordinateur avec macOS.
 1. Activer le logiciel **Accessibility Inspector**{lang=en}.
@@ -30,7 +30,7 @@ De plus, il n’existe pas comme pour le web de documentation technique permetta
 1. Vérifier : 
 	- qu’un rôle est disponible dans le paramètre « *Traits*{lang=en} » (par exemple, *Bouton, Tab, Text Field*{lang=en}) ; 
 	- que le rôle est pertinent au regard de la fonctionnalité associée (par exemple, un composant qui déclenche l’ouverture d’une fenêtre modale et qui est présenté comme *Static text*{lang=en} a un rôle non pertinent, il devrait être identifié comme un bouton) ; 
-	- qu’un nom est disponible dans le paramètre « Label » et que ce nom est pertinent, c’est-à-dire qu’il permet de comprendre la fonction de l’élément (excepté les liens et les champs de formulaires, évalués dans des critères dédiés).
+	- qu’un nom est disponible dans le paramètre « Label » et que ce nom est pertinent, c’est-à-dire qu’il permet de comprendre la fonction de l’élément (excepté les liens et les champs de formulaire, évalués dans des critères dédiés).
 1. Si le composant a un état perceptible (activé, désactivé, sélectionné), vérifier que cet état : 
 	- est disponible dans le paramètre « *Traits*{lang=en} » ;
 	- ou est indiqué dans le paramètre « Label ».
@@ -39,7 +39,7 @@ De plus, il n’existe pas comme pour le web de documentation technique permetta
 	- ou est indiqué dans le paramètre « Label ».
 1. Si c’est le cas, **le critère est validé**.
 
-###### iOS Avec le contrôle vocal
+###### iOS avec le contrôle vocal
 
 L’application de contrôle vocal permet aux utilisateurs de naviguer à la voix. 
 
@@ -51,11 +51,11 @@ Le contrôle vocal va permettre de déceler les composants utilisables au touche
 1. Afficher les libellés des composants interactifs : depuis l’écran de paramètres du contrôle vocal, atteindre le bouton « Superposition » et l’activer, puis choisir « Noms des éléments ».
 1. Dorénavant, lorsque le contrôle vocal sera activé, des infobulles grises apparaîtront au-dessus des éléments interactifs qui ont des noms accessibles. À noter que si l’écran possède un très grand nombre de contrôles interactifs, les noms accessibles s’afficheront par groupes successifs (un groupe de noms accessibles disparaît et un autre apparaît).
 
-Ce qu’il faut savoir : seuls les éléments qui ont des rôles interactifs reconnus par l’API d’accessibilité posséderont un nom accesssible. Ceci va permettre de repérer rapidement quels éléments utilisables au toucher ne sont pas reconnus par le contrôle vocal et ne sont donc pas des éléments interactifs (ce qui constitue une non-conformité).
+Ce qu’il faut savoir : seuls les éléments qui ont des rôles interactifs reconnus par l’API d’accessibilité posséderont un nom accessible. Ceci va permettre de repérer rapidement quels éléments utilisables au toucher ne sont pas reconnus par le contrôle vocal et ne sont donc pas des éléments interactifs (ce qui constitue une non-conformité).
 
 Procédure : 
 
-1. Repérer dans l’écran tous les contrôles interactifs (activables au toucher, excepté les liens et les champs de formulaires, évalués dans des critères dédiés).
+1. Repérer dans l’écran tous les contrôles interactifs (activables au toucher, excepté les liens et les champs de formulaire, évalués dans des critères dédiés).
 1. Activer le contrôle vocal et vérifier que tous les contrôles interactifs identifiés possèdent un nom accessible associé (infobulle grise).
 1. Si c’est le cas, vérifier que le nom accessible associé est pertinent.
 1. Si c’est le cas, **les conditions sur la pertinence du nom accessible sont validées**.
@@ -68,7 +68,7 @@ Procédure :
 1. Vérifier :
 	- qu’un rôle est restitué (par exemple, bouton, zone de modification, lien) ; 
 	- que le rôle restitué est pertinent au regard de la fonctionnalité associée (par exemple, un composant qui déclenche l’ouverture d’une fenêtre modale et qui est restitué « zone de modification » a un rôle non pertinent, il devrait être identifié comme un bouton) ; 
-	- qu’un nom est restitué et que ce nom est pertinent, c’est-à-dire qu’il permet de comprendre la fonction de l’élément (excepté les liens et les champs de formulaires, évalués dans des critères dédiés) ;
+	- qu’un nom est restitué et que ce nom est pertinent, c’est-à-dire qu’il permet de comprendre la fonction de l’élément (excepté les liens et les champs de formulaire, évalués dans des critères dédiés) ;
 	- que si le composant a un état perceptible (activé, désactivé, sélectionné), cet état est restitué ;
 	- que si le composant peut changer d’état (par exemple bouton à bascule, potentiomètre), réaliser les actions nécessaires pour tester les différents états et vérifier que chaque changement d’état est correctement restitué (le passage à l’état sélectionné, l’augmentation du potentiomètre) ;
 	- que si le composant a une valeur perceptible (valeur d’un potentiomètre), cette valeur est restituée.

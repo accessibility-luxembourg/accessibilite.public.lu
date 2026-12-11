@@ -6,7 +6,7 @@
 1. Vérifier pour chaque champ de formulaire, que le nom accessible déterminé au {% crit 9.2 %} contient au moins l’intitulé visible déterminé au {% crit 9.1 %}.
 1. Si c’est le cas, **le critère est validé**.
 
-###### Avec le contrôle vocal
+###### iOS avec le contrôle vocal
 
 1. Activer le **contrôle vocal**.
 1. Repérer dans l’écran les champs de formulaire qui ont un intitulé visible et un nom accessible. 

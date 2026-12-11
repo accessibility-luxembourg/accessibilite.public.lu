@@ -8,7 +8,7 @@
 	- le déplacement automatique du focus du clavier dans un autre champ après la saisie d’un certain nombre de caractères.
 1. Vérifier que :
 	- l’utilisateur est averti par un message de l’action et du type de changement avant son déclenchement ;
-	- ou le changement de contexte est initié par un bouton  explicite ;
+	- ou le changement de contexte est initié par un bouton explicite ;
 	- ou le changement de contexte est initié par un lien explicite.
 1. Si c’est le cas, **le critère est validé**.
 

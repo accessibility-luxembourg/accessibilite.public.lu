@@ -6,7 +6,7 @@ Dans ce critère, on ne contrôle que les éléments qui ne doivent pas être in
 1. Vérifier que le rôle restitué par le lecteur d’écran correspond à la nature de l’élément (par exemple, lorsque le lecteur d’écran atteint ce qui apparaît comme un paragraphe et qu’il restitue « Bouton », il s’agit d’une erreur, aucun rôle n’est restitué sur les paragraphes).
 1. Si c’est le cas, **le critère est validé**.
 
-###### iOS Avec *Accessibility Inspector*{lang=en}
+###### iOS avec *Accessibility Inspector*{lang=en}
 
 1. Connecter le terminal mobile iOS à l’ordinateur avec macOS.
 1. Activer le logiciel **Accessibility Inspector**{lang=en}.

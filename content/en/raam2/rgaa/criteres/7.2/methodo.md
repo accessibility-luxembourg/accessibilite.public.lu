@@ -24,7 +24,7 @@
 1. Activer le **lecteur d’écran**.
 1. Utiliser le menu des commandes de lecture et sélectionner « Titres ».
 1. Parcourir les titres en glissant un doigt vers le haut ou vers le bas.
-1.  Vérifier que chaque titre identifié au {% crit 7.1 %} est pertinent, c’est-à-dire : 
+1. Vérifier que chaque titre identifié au {% crit 7.1 %} est pertinent, c’est-à-dire : 
 	- que le titre est utile à la structuration de l’écran ;
 	- que le texte contenu dans le titre permet de comprendre le contenu de la section titrée.
 1. Si c’est le cas, **le critère est validé**.

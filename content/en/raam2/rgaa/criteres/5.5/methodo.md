@@ -2,7 +2,7 @@
 
 1. Connecter un **clavier externe** (et [paramétrer la navigation au clavier](methodo-test.md#clavier-externe)).
 1. Parcourir l’écran et repérer les contenus additionnels qui apparaissent à la prise de focus sur un composant d’interface.
-1. Vérifier que le contenu additionnel peut être masqué par une touche du clavier (la touche <kbd>ESC</kbd> par exemple).
+1. Vérifier que le contenu additionnel peut être masqué par une touche du clavier (la touche <kbd>Échap</kbd> par exemple).
 1. Vérifier que le contenu additionnel reste visible : 
 	- jusqu’à ce que le focus soit déplacé en dehors du composant d’interface et du contenu additionnel ;
 	- ou tant que le focus est positionné sur le composant d’interface ou dans le contenu additionnel ;

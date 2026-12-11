@@ -22,8 +22,8 @@ const dataRAWeb2sortedEN = {topics: criteresRAWeb2sortedEN.topics, md: lib.mdCri
 const dataRAAM2 = {topics: criteresRAAM2.topics, md: lib.mdCriteres(), slugify: lib.slugifySC, tech2URL: lib.tech2URL, langOnWCAG: lib.langOnWCAG, langOnEUNorm: lib.langOnEUNorm, shortList: [], message:'', autoTests: {}, levels: RAAM2normLevels, WCAGrules: WCAG2rules, actRules: ACTrules, apptRules: APPTrules, sortNorm: false, normVersion: "EN 301 549 V4.1.1 (2026-09)", framework: "RAAM"}
 const dataRAAM2sortedEN = {topics: criteresRAAM2sortedEN.topics, md: lib.mdCriteres(), slugify: lib.slugifySC, tech2URL: lib.tech2URL, langOnWCAG: lib.langOnWCAG, langOnEUNorm: lib.langOnEUNorm, shortList: [], message:'', autoTests: {}, levels: RAAM2normLevels, WCAGrules: WCAG2rules, actRules: ACTrules, apptRules: APPTrules, sortNorm: true, normVersion: "EN 301 549 V4.1.1 (2026-09)", framework: "RAAM"}
 
-const glossaryRAWeb2 = {glossary: genNewRGAA.generateGlossary('./content/fr/raweb2', 'critère'), slugify: lib.slugify, md: lib.mdGlossary}
-const glossaryRAAM2 = {glossary: genNewRGAA.generateGlossary('./content/fr/raam2', 'critère'), slugify: lib.slugify, md: lib.mdGlossary}
+const glossaryRAWeb2 = {glossary: genNewRGAA.generateGlossary('./content/fr/raweb2', 'critère'), slugify: lib.slugifyRaweb2, md: lib.mdGlossary}
+const glossaryRAAM2 = {glossary: genNewRGAA.generateGlossary('./content/fr/raam2', 'critère'), slugify: lib.slugifyRaweb2, md: lib.mdGlossary}
 
 
 const criteresRAWeb1 = genNewRGAA.generateCriteria('./content/fr/raweb1')

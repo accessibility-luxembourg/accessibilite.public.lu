@@ -21,4 +21,4 @@ Le critère ne s’applique pas aux contenus dont l’agencement requiert deux d
 
 Lorsqu’il est ici question de pixel, il s’agit du [pixel CSS tel que défini par le W3C dans la spécification WCAG2ICT](https://www.w3.org/TR/wcag2ict-22/#applying-css-pixel-to-non-web-documents-and-software). 
 
-Les valeurs de 320px et 256px sont les valeurs normatives issues de la norme EN 301 549, néanmoins, les terminaux mobiles ne permettent pas tous d’atteindre ces valeurs. Lorsque les valeurs cibles ne peuvent pas être atteintes, il est acceptable de réaliser le test avec les plus petites valeurs atteignables dans le terminal de test et de consigner cette valeur dans le relevé d’audit.
+Les valeurs de 320 px et 256 px sont les valeurs normatives issues de la norme EN 301 549, néanmoins, les terminaux mobiles ne permettent pas tous d’atteindre ces valeurs. Lorsque les valeurs cibles ne peuvent pas être atteintes, il est acceptable de réaliser le test avec les plus petites valeurs atteignables dans le terminal de test et de consigner cette valeur dans le relevé d’audit.

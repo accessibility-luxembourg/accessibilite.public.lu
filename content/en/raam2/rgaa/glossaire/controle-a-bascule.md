@@ -2,7 +2,7 @@
 title: Contrôle à bascule
 ---
 
-Un contrôle à bascule est un contrôle qui peut avoir 2 ou 3 états, et dont l’état défini par l’utilisateur est persistant jusqu’au prochain changement d’état. Cela peut être un contrôle de verrouillage de l’écran (l’écran est soit allumé soit éteint), un contrôle permettant d’activer ou désactiver les notifications d’une application.
+Un contrôle à bascule est un contrôle qui peut avoir deux ou trois états, et dont l’état défini par l’utilisateur est persistant jusqu’au prochain changement d’état. Cela peut être un contrôle de verrouillage de l’écran (l’écran est soit allumé soit éteint), un contrôle permettant d’activer ou de désactiver les notifications d’une application.
 
 Exemples de contrôles à bascule : 
 
