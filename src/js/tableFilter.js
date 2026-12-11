@@ -72,6 +72,7 @@ function initTableFilter(table, tableIndex, t) {
     const input = document.createElement('input')
     input.type = 'search'
     input.id = id
+    input.title = t.label(visibleText(th).replace(/\s+/g, ' ').trim())
     input.autocomplete = 'off'
     td.append(label, input)
     filterRow.append(td)
