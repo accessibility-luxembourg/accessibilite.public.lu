@@ -13,3 +13,7 @@ Techniques:
 #### Notes techniques
 
 Les boutons `<input type="image"/>` s’évaluent au {% crit 11.13 %} et au {% crit 11.14 %}.
+
+#### Cas particuliers
+
+Le critère ne s’applique pas aux composants de formulaire gérés par le navigateur et qui ne peuvent être modifiés par les auteurs.

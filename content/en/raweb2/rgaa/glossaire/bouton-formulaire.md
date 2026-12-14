@@ -11,3 +11,5 @@ En HTML, il y a trois types de boutons de formulaire :
 - Élément `<button>`.
 
 Il est également possible de restituer un bouton à l’aide du rôle WAI-ARIA `button`.
+
+Voir également : [Nom accessible de bouton](#nom-accessible-de-bouton)

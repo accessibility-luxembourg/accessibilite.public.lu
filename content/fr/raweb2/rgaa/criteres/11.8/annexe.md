@@ -6,3 +6,8 @@ Techniques:
   - ARIA17
   - H71
 ---
+
+
+#### Notes techniques
+
+Lorsque l’élément `<legend>` n’est pas un enfant direct de l’élément `<fieldset>`, son contenu n’est pas utilisé pour calculer le nom accessible.

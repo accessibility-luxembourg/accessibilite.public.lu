@@ -7,8 +7,8 @@ RAWEB1.1: N/A
 
 Le critère ne s’applique pas : 
 
-- aux propriétés de présentation gérées par les styles natifs du navigateur sans aucune modification par l’auteur ;
-- lorsqu’une propriété de présentation spécifique est [essentielle](#essentiel).
+- aux éléments dont l’affichage est géré par le navigateur sans aucune modification par l’auteur ;
+- lorsque le non-respect des préférences de l'utilisateur est [essentiel](#essentiel) au contenu ou à la fonctionnalité.
 
 #### Notes techniques
 

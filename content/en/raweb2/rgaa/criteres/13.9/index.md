@@ -1,3 +1,3 @@
 ---
-title: Dans chaque page web, les fonctionnalités activables par la réalisation d’actions simultanées sont-elles activables sans actions simultanées (hors cas particuliers) ?
+title: Dans chaque page web, les fonctionnalités nécessitant la réalisation d’actions simultanées disposent-elles d’une alternative sans action simultanée (hors cas particuliers) ?
 ---

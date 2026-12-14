@@ -4,6 +4,7 @@ EN301549-V4: 9.1.1.1
 Techniques:
   - ARIA6
   - ARIA9
+  - G82
   - G100
   - G143
   - H36

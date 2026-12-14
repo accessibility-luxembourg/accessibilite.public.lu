@@ -9,6 +9,8 @@ Techniques:
 
 #### Notes techniques
 
+Auteur s’entend ici comme l’auteur du site web.
+
 ##### Note 1
 
 Lorsqu’un contenu d’une interface configurable peut être repositionné par l’utilisateur, alors seules les positions initiales du contenu déplaçable sont prises en compte.

@@ -2,6 +2,7 @@
 EN301549-V4: 9.1.3.2
 WCAG: 1.3.2
 Techniques:
+  - C6
   - C8
   - F1
   - F32

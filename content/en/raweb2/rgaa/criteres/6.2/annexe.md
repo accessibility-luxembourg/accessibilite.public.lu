@@ -9,6 +9,7 @@ Techniques:
   - F63
   - G53
   - G91
+  - H2
   - H30
   - H33
   - H77

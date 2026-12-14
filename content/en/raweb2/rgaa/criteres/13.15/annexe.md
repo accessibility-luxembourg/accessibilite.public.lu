@@ -4,7 +4,6 @@ WCAG: 1.1.1
 RAWEB1.1: 13.5
 Techniques:
   - F71
-  - G135
   - H86
 ---
 

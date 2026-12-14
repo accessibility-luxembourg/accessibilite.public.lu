@@ -4,6 +4,7 @@ WCAG: 1.4.1
 Techniques:
   - F13
   - F73
+  - F81
   - G14
   - G182
   - G183

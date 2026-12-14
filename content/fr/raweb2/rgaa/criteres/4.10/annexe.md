@@ -19,3 +19,8 @@ Techniques:
 #### Cas particuliers
 
 Voir les cas particuliers du {% crit 4.2 %}.
+
+
+#### Notes techniques
+
+La pertinence des sous-titres automatiques générés par certaines plateformes doit être évaluée. 

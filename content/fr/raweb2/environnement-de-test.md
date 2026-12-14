@@ -69,8 +69,8 @@ Pour tester un site web sur un terminal mobile, l’environnement de test devra 
         </thead>
         <tbody>
         <tr>
-            <td>Android natif</td>
-            <td>TalkBack (dernière version)</td>
+            <td>Android natif (version attendue : version stable la plus récente ou l'une des deux versions majeures précédentes)</td>
+            <td>TalkBack</td>
             <td>Chrome</td>
         </tr>
         </tbody>
@@ -89,8 +89,8 @@ Pour tester un site web sur un terminal mobile, l’environnement de test devra 
         </thead>
         <tbody>
         <tr>
-            <td>iOS</td>
-            <td>VoiceOver (dernière version)</td>
+            <td>iOS (version attendue : version stable la plus récente ou l'une des deux versions majeures précédentes)</td>
+            <td>VoiceOver</td>
             <td>Safari</td>
         </tr>
         </tbody>

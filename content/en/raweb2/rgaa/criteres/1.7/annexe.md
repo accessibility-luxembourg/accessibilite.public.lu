@@ -5,7 +5,6 @@ Techniques:
   - C22
   - C30
   - G140
-  - G136
 ACT:
   - 19
 ---

@@ -17,4 +17,4 @@ Le critère ne s’applique pas lorsque :
 
 #### Notes techniques 
 
-Le critère 13.5 s’intéresse aux gestes complexes, notamment les gestes qui nécessitent que le dispositif de pointage suive une trajectoire précise. À l’inverse du {% crit 13.6 %} qui s’intéresse aux mouvements de glissements qui ne tiennent pas compte des trajectoires du dispositif de pointage.
+Le critère 13.5 s’intéresse aux gestes complexes, notamment les gestes qui nécessitent que le dispositif de pointage suive une trajectoire. Le {% crit 13.6 %} s’intéresse aux mouvements dont seuls les deux points de départ et d’arrivée comptent.

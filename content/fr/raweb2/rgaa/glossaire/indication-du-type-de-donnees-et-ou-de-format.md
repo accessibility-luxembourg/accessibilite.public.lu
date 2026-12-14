@@ -7,7 +7,7 @@ Indication textuelle permettant à l’utilisateur de savoir quel est le type de
 Exemples :
 
 - Courriel (format : vous@domaine.com) ;
-- Code postal (4 chiffres : ex. L-2450) ;
+- Code postal (4 chiffres : ex. 2450) ;
 - Date (format : JJ/MM/AAAA) ;
 - Montant en euros ; 
 - Mot de passe (au moins 16 caractères, un chiffre, une lettre majuscule, une lettre minuscule et un caractère spécial) ;

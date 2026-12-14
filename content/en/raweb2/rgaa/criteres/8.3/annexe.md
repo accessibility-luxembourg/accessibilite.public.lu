@@ -13,7 +13,8 @@ Le critère ne s’applique pas :
 - aux noms propres ;
 - aux [termes techniques](#termes-techniques) ;
 - aux passages de texte dont la langue ne peut pas être déterminée ;
-- aux noms communs de langue étrangère couramment utilisés dans la langue par défaut de la page web ;
+- aux noms communs d’origine étrangère, présents dans des dictionnaires de la langue du document ;
+- aux noms communs d’origine étrangère et d’usage courant dont la prononciation ne provoque pas d’incompréhension ;
 - aux termes de langue étrangère soumis, via un [champ de formulaire](#champ-de-saisie-de-formulaire) et rappelé dans la page (par exemple comme indication du terme recherché dans le cas d’un moteur de recherche) ;
 - aux termes ou passages de texte issus d’une langue morte ou imaginaire pour laquelle il n’existe pas d’interprétation vocale.
 
