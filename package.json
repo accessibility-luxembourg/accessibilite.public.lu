@@ -18,7 +18,8 @@
     "test:access": "concurrently -k -s first 'npm:serve' 'npm:checkaccess'",
     "test:resources": "concurrently -k -s first 'npm:serve' 'npm:checkresources'",
     "test:visual": "concurrently -k -s first 'npm:serve' 'npm:visual'",
-    "test": "npm run test:links && npm run test:access && npm run test:resources && npm run test:visual"
+    "test": "npm run test:links && npm run test:access && npm run test:resources && npm run test:visual", 
+    "bundle": "node scripts/referentiel-bundle.js concat content/fr/raweb2 bundle/raweb2-criteres-fr.md bundle/raweb2-glossaire-fr.md && node scripts/referentiel-bundle.js concat content/fr/raam2 bundle/raam2-criteres-fr.md bundle/raam2-glossaire-fr.md"
   },
   "watch": {
     "build": {

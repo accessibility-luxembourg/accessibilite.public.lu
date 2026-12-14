@@ -4,7 +4,7 @@
 1. Sinon, repérer dans l’application, une fonctionnalité permettant de modifier toutes ou certaines propriétés d’espacements des textes (interlignage, marge, espacement des lettres et des mots).
 1. Sinon, le critère ne s’applique pas.
 1. Si un mécanisme existe : 
-	1. [Déterminer quelle est la taille de la police par défaut définie dans l’application](methodo-test.html#evaluer-la-taille-d-un-texte).
+	1. [Déterminer quelle est la taille de la police par défaut définie dans l’application](methodo-test.html#evaluer-la-taille-d-un-texte-ou-d-un-composant).
 	1. Depuis le mécanisme identifié, faire varier chacune des propriétés disponibles pour : 
 		- définir l’interlignage à 1,5 fois la taille de la police ;
 		- définir l’espacement entre les paragraphes à 2 fois la taille de la police ;

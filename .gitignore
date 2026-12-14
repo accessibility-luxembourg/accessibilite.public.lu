@@ -8,6 +8,7 @@ dist.zip
 todo.txt
 .DS_Store
 .env
+bundle
 
 # Visual regression test output
 test/screenshots/actual/

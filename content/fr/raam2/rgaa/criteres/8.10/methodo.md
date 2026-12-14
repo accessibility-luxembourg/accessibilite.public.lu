@@ -21,7 +21,7 @@
 		- que la taille de la cible est d’au moins 24 par 24 pixels CSS ; 
 		- ou que la cible, si elle est de taille réduite (moins de 24 px sur 24 px) est positionnée de telle sorte que si un cercle de 24 pixels CSS de diamètre est centré sur la [boîte de délimitation](#boite-de-delimitation), le cercle ne croise aucune autre cible ni le cercle d’une autre cible de taille réduite.
 1. Si d’autres cibles non identifiées par les méthodes précédentes semblent problématiques à l’œil nu, réaliser des contrôles manuels : 
-	1. Capturer l’écran à évaluer en [réalisant des captures d’écran](methodo-test.md#realiser-des-captures-d-ecran) des éléments à évaluer (et en les [important sur l’ordinateur](methodo-test.md#importer-des-captures-d-ecrans-sur-l-ordinateur)).
+	1. Capturer l’écran à évaluer en [réalisant des captures d’écran](methodo-test.html#realiser-des-captures-d-ecran) des éléments à évaluer (et en les [important sur l’ordinateur](methodo-test.html#importer-des-captures-d-ecrans-sur-l-ordinateur)).
 	1. Depuis la capture d’écran ouverte dans le logiciel de retouche, activer l’outil de sélection rectangulaire et dessiner un rectangle autour des composants pour lesquels vous souhaitez déterminer la taille.
 	1. Vérifier : 
 		- que la taille de la cible est d’au moins 24 par 24 pixels CSS ; 
@@ -38,7 +38,7 @@
     - ou la taille de la cible est déterminée par les styles natifs de la plateforme sans aucune modification par l’auteur (par exemple, une case à cocher native) ; 
     - ou une présentation spécifique de la cible est essentielle ou est légalement requise pour transmettre l’information (par exemple, des marqueurs de localisation sur une carte interactive).
 1. Sinon, pour les cibles restantes qui ne correspondent pas aux cas particuliers, continuer l’évaluation (application mobile et web view) : 
-	1. Capturer l’écran à évaluer en [réalisant des captures d’écran](methodo-test.md#realiser-des-captures-d-ecran) des éléments à évaluer (et en les [important sur l’ordinateur](methodo-test.md#importer-des-captures-d-ecrans-sur-l-ordinateur)).
+	1. Capturer l’écran à évaluer en [réalisant des captures d’écran](methodo-test.html#realiser-des-captures-d-ecran) des éléments à évaluer (et en les [important sur l’ordinateur](methodo-test.html#importer-des-captures-d-ecrans-sur-l-ordinateur)).
 	1. Depuis la capture d’écran ouverte dans le logiciel de retouche, activer l’outil de sélection rectangulaire et dessiner un rectangle autour des composants pour lesquels vous souhaitez déterminer la taille.
 	1. Vérifier : 
 		- que la taille de la cible est d’au moins 24 par 24 pixels CSS ; 
@@ -60,7 +60,7 @@
 1. Si d’autres cibles non identifiées par Accessibility scanner semblent problématiques à l’œil nu, réaliser des contrôles manuels : 
 	1. Ouvrir les [Options pour les développeurs](methodo-test.html#activer-les-options-pour-les-developpeurs-sur-android).
 	1. Dans la section « <em>Tracé</em> » (ou « <em>Dessin</em> »), activer l’option « <em>Afficher les contours</em> ».
-	1. Capturer l’écran à évaluer en [réalisant des captures d’écran](methodo-test.md#realiser-des-captures-d-ecran) des éléments à évaluer (et en les [important sur l’ordinateur](methodo-test.md#importer-des-captures-d-ecrans-sur-l-ordinateur)).
+	1. Capturer l’écran à évaluer en [réalisant des captures d’écran](methodo-test.html#realiser-des-captures-d-ecran) des éléments à évaluer (et en les [important sur l’ordinateur](methodo-test.html#importer-des-captures-d-ecrans-sur-l-ordinateur)).
 	1. Depuis la capture d’écran ouverte dans le logiciel de retouche, activer l’outil de sélection rectangulaire et dessiner un rectangle autour des composants pour lesquels vous souhaitez déterminer la taille.
 	1. Vérifier : 
 		- que la taille de la cible est d’au moins 24 par 24 pixels CSS ; 

@@ -77,17 +77,17 @@ Cette suppression des critères permet d’alléger la lecture et de pallier un 
 
 Les principes généraux de l’alternative sont décrits dans la méthodologie : 
 
-- [Alternative à une partie du contenu (contenu alternatif)](methodologie.html/#alternative-a-une-partie-du-contenu-contenu-alternatif)
-- [Version de remplacement conforme](methodologie.html/#version-de-remplacement-conforme)
+- [Alternative à une partie du contenu (contenu alternatif)](methodo-test.html#alternative-a-une-partie-du-contenu-contenu-alternatif)
+- [Version de remplacement conforme](methodo-test.html#version-de-remplacement-conforme)
 
 ### 6 nouveaux critères issus des critères de succès WCAG 2.2
 
-- [10.8](criteres.html#critere-10-8) (WCAG 2.4.11) Chaque composant d’interface recevant le focus du clavier est-il au moins partiellement visible ?
-- [10.12](criteres.html#critere-10-12) (WCAG 2.5.8) Chaque cible a-t-elle une taille suffisante pour tout dispositif de pointage (hors cas particuliers) ?
-- [11.22](criteres.html#critere-11-22) (WCAG 3.3.7) Chaque saisie d’information redondante, dans un même processus, est-elle facilitée (hors cas particuliers) ?
-- [12.5](criteres.html#critere-12-5) (WCAG 3.2.6) Dans chaque ensemble de pages, les mécanismes d’aide se présentent-ils toujours dans le même ordre relatif dans le code source (hors cas particuliers) ?
-- [13.6](criteres.html#critere-13-6) (WCAG 2.5.7) Dans chaque page web, les fonctionnalités utilisables ou disponibles au moyen d’un mouvement de glissement peuvent-elles être également disponibles au moyen d’un geste simple (hors cas particuliers) ?
-- [13.14](criteres.html#critere-13-14) (WCAG 3.3.8) Pour chaque étape d’un processus d’authentification, aucun test cognitif n’est requis, à moins que le test réponde à l’une des exigences suivantes. Cette règle est-elle respectée ?
+- [10.8](criteres.html#crit-10-8) (WCAG 2.4.11) Chaque composant d’interface recevant le focus du clavier est-il au moins partiellement visible ?
+- [10.12](criteres.html#crit-10-12) (WCAG 2.5.8) Chaque cible a-t-elle une taille suffisante pour tout dispositif de pointage (hors cas particuliers) ?
+- [11.22](criteres.html#crit-11-22) (WCAG 3.3.7) Chaque saisie d’information redondante, dans un même processus, est-elle facilitée (hors cas particuliers) ?
+- [12.5](criteres.html#crit-12-5) (WCAG 3.2.6) Dans chaque ensemble de pages, les mécanismes d’aide se présentent-ils toujours dans le même ordre relatif dans le code source (hors cas particuliers) ?
+- [13.6](criteres.html#crit-13-6) (WCAG 2.5.7) Dans chaque page web, les fonctionnalités utilisables ou disponibles au moyen d’un mouvement de glissement peuvent-elles être également disponibles au moyen d’un geste simple (hors cas particuliers) ?
+- [13.14](criteres.html#crit-13-14) (WCAG 3.3.8) Pour chaque étape d’un processus d’authentification, aucun test cognitif n’est requis, à moins que le test réponde à l’une des exigences suivantes. Cette règle est-elle respectée ?
 
 ## Principales évolutions des critères par thématiques
 
@@ -95,7 +95,7 @@ Les principes généraux de l’alternative sont décrits dans la méthodologie�
 
 De manière générale, la rédaction des critères a été allégée pour faire porter le détail du calcul du nom accessible par l’entrée de glossaire correspondante, ceci afin d’éviter les nombreuses répétitions et les problèmes liés aux conditions des critères. Les méthodologies citent toujours les attributs en jeu dans le calcul du nom accessible pour chaque type d’image.
 
-Des notes techniques sur le [critère 1.3](criteres.html#critere-1-3) ont été ajoutées pour mieux expliciter la méthodologie d’audit, en particulier sur les liens lorsqu’ils sont intégrés dans des éléments interactifs. 
+Des notes techniques sur le [critère 1.3](criteres.html#crit-1-3) ont été ajoutées pour mieux expliciter la méthodologie d’audit, en particulier sur les liens lorsqu’ils sont intégrés dans des éléments interactifs. 
 
 #### Nouveaux tests
 
@@ -105,9 +105,9 @@ Le test [1.7.7](criteres.html#test-1-7-7) est ajouté pour prendre en compte les
 
 #### Exigences déplacées
 
-L’évaluation du nom accessible des boutons images se fait maintenant dans les critères dédiés de la thématique « Formulaires » aux critères [11.13](criteres.html#critere-11-13) et [11.14](criteres.html#critere-11-14).
+L’évaluation du nom accessible des boutons images se fait maintenant dans les critères dédiés de la thématique « Formulaires » aux critères [11.13](criteres.html#crit-11-13) et [11.14](criteres.html#crit-11-14).
 
-L’évaluation des alternatives aux CAPTCHA est déplacée au critère [13.12](criteres.html#critere-13-12). Le critère est réécrit pour être retranscrit plus fidèlement l’exigence dans les WCAG : une alternative est nécessaire, que le CAPTCHA soit graphique ou sonore.
+L’évaluation des alternatives aux CAPTCHA est déplacée au critère [13.12](criteres.html#crit-13-12). Le critère est réécrit pour être retranscrit plus fidèlement l’exigence dans les WCAG : une alternative est nécessaire, que le CAPTCHA soit graphique ou sonore.
 
 #### Tests supprimés
 
@@ -121,11 +121,11 @@ L’implémentation d’une description détaillée grâce à l’attribut `aria
 
 Aucune modification des exigences.
 
-Une note technique est ajoutée au critère [2.1](criteres.html#critere-2-1) pour expliciter le fait que `aria-labelledby` et `aria-label` ne sont pas considérés dans le RAWEB 2 comme des méthodes conformes de nommage.
+Une note technique est ajoutée au critère [2.1](criteres.html#crit-2-1) pour expliciter le fait que `aria-labelledby` et `aria-label` ne sont pas considérés dans le RAWEB 2 comme des méthodes conformes de nommage.
 
 ### Couleurs
 
-Le critère de l’information par la couleur a été divisé en deux critères [3.1](criteres.html#critere-3-1) et [3.2](criteres.html#critere-3-2) distincts (pour répondre à l’objectif d’alignement avec les critères de la norme). Les exigences restent les mêmes.
+Le critère de l’information par la couleur a été divisé en deux critères [3.1](criteres.html#crit-3-1) et [3.2](criteres.html#crit-3-2) distincts (pour répondre à l’objectif d’alignement avec les critères de la norme). Les exigences restent les mêmes.
 
 Le critère qui évalue les liens en environnement de texte, dans la thématique « Présentation » du RAWEB 1.1, intègre le critère 3.1 en tant que test. L’exigence reste la même.
 
@@ -139,17 +139,17 @@ Le test [3.4.3](criteres.html#test-3-4-3) est ajouté pour prendre en charge exp
 
 #### Nouveau critère 
 
-Le critère [4.8](criteres.html#critere-4-8) est ajouté pour évaluer la synchronisation de l’audiodescription.
+Le critère [4.8](criteres.html#crit-4-8) est ajouté pour évaluer la synchronisation de l’audiodescription.
 
 #### Nouveau test 
 
-Les critères évaluant la présence d’une audiodescription ([4.6](criteres.html#critere-4-6) et [4.7](criteres.html#critere-4-7)) évoluent. Un nouveau test (4.6.2) est ajouté qui autorise, dans le cas d’un <q>« média temporel synchronisé pré-enregistré dont l’accès aux informations visuelles importantes ne dépend pas de la temporalité de la vidéo »</q> de proposer une alternative texte au contenu visible dans la vidéo, plutôt qu’une audiodescription (en application de la technique WCAG [G203](https://www.w3.org/WAI/WCAG22/Techniques/general/G203)). Le test 4.7.2 en évalue la pertinence.
+Les critères évaluant la présence d’une audiodescription ([4.6](criteres.html#crit-4-6) et [4.7](criteres.html#crit-4-7)) évoluent. Un nouveau test (4.6.2) est ajouté qui autorise, dans le cas d’un <q>« média temporel synchronisé pré-enregistré dont l’accès aux informations visuelles importantes ne dépend pas de la temporalité de la vidéo »</q> de proposer une alternative texte au contenu visible dans la vidéo, plutôt qu’une audiodescription (en application de la technique WCAG [G203](https://www.w3.org/WAI/WCAG22/Techniques/general/G203)). Le test 4.7.2 en évalue la pertinence.
 
 #### Exigences modifiées
 
-Dans le RAWEB 1.1, il était demandé la présence d’une piste de sous-titres vocalisés. L’exigence de la norme a évolué, ainsi le critère [4.14](criteres.html#critere-4-14) ne réclame plus une telle implémentation, mais attend simplement que si une telle piste de vocalisation des sous-titres est présente, elle puisse être lancée par les utilisateurs.
+Dans le RAWEB 1.1, il était demandé la présence d’une piste de sous-titres vocalisés. L’exigence de la norme a évolué, ainsi le critère [4.14](criteres.html#crit-4-14) ne réclame plus une telle implémentation, mais attend simplement que si une telle piste de vocalisation des sous-titres est présente, elle puisse être lancée par les utilisateurs.
 
-Dans le critère [4.15](criteres.html#critere-4-15) <q>« La séquence sonore a une durée inférieure ou égale à 3 secondes »</q> n’est plus une condition de conformité, et devient un critère d’applicabilité du critère. Un cas particulier est donc ajouté <q>« Le critère ne s’applique pas lorsque le son déclenché automatiquement a une durée inférieure ou égale à 3 secondes »</q>.
+Dans le critère [4.15](criteres.html#crit-4-15) <q>« La séquence sonore a une durée inférieure ou égale à 3 secondes »</q> n’est plus une condition de conformité, et devient un critère d’applicabilité du critère. Un cas particulier est donc ajouté <q>« Le critère ne s’applique pas lorsque le son déclenché automatiquement a une durée inférieure ou égale à 3 secondes »</q>.
 
 #### Exigences déplacées 
 
@@ -157,11 +157,11 @@ Les critères relatifs à l’évaluation des lecteurs (contrôle au clavier et 
 
 #### Tests supprimées
 
-Les tests évaluant la présence obligatoire (et la pertinence) d’une audiodescription pour les médias seulement vidéo ont été supprimés (4.5.1 et 4.6.1 dans le RAWeb 1.1). En effet, les médias seulement vidéo peuvent être accompagnés d’une transcription textuelle ou d’une audiodescription (déjà évaluée sur les critères [4.2](criteres.html#critere-4-2) et [4.3](criteres.html#critere-4-3)), une seule des deux suffit. L’audiodescription n’est requise que pour les médias synchronisés.
+Les tests évaluant la présence obligatoire (et la pertinence) d’une audiodescription pour les médias seulement vidéo ont été supprimés (4.5.1 et 4.6.1 dans le RAWeb 1.1). En effet, les médias seulement vidéo peuvent être accompagnés d’une transcription textuelle ou d’une audiodescription (déjà évaluée sur les critères [4.2](criteres.html#crit-4-2) et [4.3](criteres.html#crit-4-3)), une seule des deux suffit. L’audiodescription n’est requise que pour les médias synchronisés.
 
 #### Conditions supprimées
 
-Le contrôle du son est supprimé des fonctionnalités nécessaires à un lecteur multimédia pour être évalué conforme ([4.16](criteres.html#critere-4-16)). Le contrôle du son dans les WCAG est une obligation restreinte aux sons déclenchés automatiquement. 
+Le contrôle du son est supprimé des fonctionnalités nécessaires à un lecteur multimédia pour être évalué conforme ([4.16](criteres.html#crit-4-16)). Le contrôle du son dans les WCAG est une obligation restreinte aux sons déclenchés automatiquement. 
 
 #### Suppression des médias non temporel
 
@@ -181,13 +181,13 @@ Néanmoins, l’algorithme étant implémenté différemment sur l’environneme
 
 Dans l’évaluation de la pertinence du nom accessible des tableaux de données ([5.4.1](criteres.html#test-5-4-1)), il est maintenant demandé de vérifier que si un titre visible est présent, alors les deux doivent contenir la même information. 
 
-Une note technique est ajoutée au critère [5.6](criteres.html#critere-5-6) pour préciser que l’absence d’attribut `scope` ne vaut que pour les en-têtes sur la première colonne ou ligne, mais, dès lors qu’elles sont positionnées sur d’autres (par exemple, troisième colonne), l’attribut `scope` est indispensable.
+Une note technique est ajoutée au critère [5.6](criteres.html#crit-5-6) pour préciser que l’absence d’attribut `scope` ne vaut que pour les en-têtes sur la première colonne ou ligne, mais, dès lors qu’elles sont positionnées sur d’autres (par exemple, troisième colonne), l’attribut `scope` est indispensable.
 
 ### Liens
 
 #### Nouveau critère
 
-Le critère [6.4](criteres.html#critere-6-4) fait partie d’une transposition plus générale du critère WCAG [3.2.4 Identification cohérente](https://www.w3.org/Translations/WCAG22-fr/#consistent-identification) dans le RAWEB 2 (un critère est également créé dans la thématique « Composants d’interface »).
+Le critère [6.4](criteres.html#crit-6-4) fait partie d’une transposition plus générale du critère WCAG [3.2.4 Identification cohérente](https://www.w3.org/Translations/WCAG22-fr/#consistent-identification) dans le RAWEB 2 (un critère est également créé dans la thématique « Composants d’interface »).
 
 Dans RAWEB 1.1, les exigences de ce critère WCAG n’existaient qu’au travers d’un critère de la thématique « Formulaires », or tous les composants d’interfaces sont concernés. 
 
@@ -199,17 +199,17 @@ Si une description détaillée est présente sur un lien, le test [6.2.6](criter
 
 ### Composants d’interface (anciennement Scripts)
 
-Le critère [7.1](criteres.html#critere-7-1) a été revu afin de mieux détailler les éléments à évaluer. Les exigences restent les mêmes.
+Le critère [7.1](criteres.html#crit-7-1) a été revu afin de mieux détailler les éléments à évaluer. Les exigences restent les mêmes.
 
 #### Nouveaux critères
 
-Le critère [7.3](criteres.html#critere-7-3) fait partie d’une transposition plus générale du critère WCAG [3.2.4 Identification cohérente](https://www.w3.org/Translations/WCAG22-fr/#consistent-identification) dans le RAWEB 2 (un critère est également créé dans la thématique « Liens »). Il vient évaluer la cohérence des composants d’interface répétés dans les ensembles de pages.
+Le critère [7.3](criteres.html#crit-7-3) fait partie d’une transposition plus générale du critère WCAG [3.2.4 Identification cohérente](https://www.w3.org/Translations/WCAG22-fr/#consistent-identification) dans le RAWEB 2 (un critère est également créé dans la thématique « Liens »). Il vient évaluer la cohérence des composants d’interface répétés dans les ensembles de pages.
 
-Les critères [7.9](criteres.html#critere-7-9) et [7.10](criteres.html#critere-7-10) encadrent l’information véhiculée par les contrôles à bascule.
+Les critères [7.9](criteres.html#crit-7-9) et [7.10](criteres.html#crit-7-10) encadrent l’information véhiculée par les contrôles à bascule.
 
-Le critère des changements de contexte a été divisé en deux critères ([7.7](criteres.html#critere-7-7) et [7.8](criteres.html#critere-7-8)) pour respecter les conditions de conformité définies dans les WCAG. En effet, les deux types de changements de contexte (au changement de valeur et à la prise de focus) ont toujours été mêlés dans un seul critère et les mêmes conditions de conformité permise. Or, elles sont différentes. 
+Le critère des changements de contexte a été divisé en deux critères ([7.7](criteres.html#crit-7-7) et [7.8](criteres.html#crit-7-8)) pour respecter les conditions de conformité définies dans les WCAG. En effet, les deux types de changements de contexte (au changement de valeur et à la prise de focus) ont toujours été mêlés dans un seul critère et les mêmes conditions de conformité permise. Or, elles sont différentes. 
 
-De plus, le critère d’ouverture des nouvelles fenêtres, dans la thématique « Consultation » du RAWEB 1.1, est intégré au critère [7.7](criteres.html#critere-7-7).
+De plus, le critère d’ouverture des nouvelles fenêtres, dans la thématique « Consultation » du RAWEB 1.1, est intégré au critère [7.7](criteres.html#crit-7-7).
 
 #### Nouveaux tests
 
@@ -219,17 +219,17 @@ Le test [7.1.7](criteres.html#test-7-1-7) permet d’invalider les composants d�
 
 #### Exigences déplacées 
 
-Le critère qui évaluait les contenus additionnels apparaissant via les styles CSS uniquement, dans la thématique « Présentation » du RAWEB 1.1, intègre le critère [7.4](criteres.html#critere-7-4).
+Le critère qui évaluait les contenus additionnels apparaissant via les styles CSS uniquement, dans la thématique « Présentation » du RAWEB 1.1, intègre le critère [7.4](criteres.html#crit-7-4).
 
-Le critère qui évaluait les contenus additionnels apparaissant au survol, à la prise de focus ou à l’activation d’un composant d’interface, dans la thématique « Présentation » du RAWEB 1.1, intègre le critère [7.4](criteres.html#critere-7-4) en tant que test.
+Le critère qui évaluait les contenus additionnels apparaissant au survol, à la prise de focus ou à l’activation d’un composant d’interface, dans la thématique « Présentation » du RAWEB 1.1, intègre le critère [7.4](criteres.html#crit-7-4) en tant que test.
 
-Le critère qui évalue le contrôle des contenus additionnels, dans la thématique « Présentation » du RAWEB 1.1, devient le critère [7.5](criteres.html#critere-7-5).
+Le critère qui évalue le contrôle des contenus additionnels, dans la thématique « Présentation » du RAWEB 1.1, devient le critère [7.5](criteres.html#crit-7-5).
 
 ### Éléments obligatoires
 
 #### Exigences déplacées 
 
-Le critère d’évaluation de l’usage approprié des balises est déplacé au critère [9.6](criteres.html#critere-9-6) dans la thématique « Structuration ».
+Le critère d’évaluation de l’usage approprié des balises est déplacé au critère [9.6](criteres.html#crit-9-6) dans la thématique « Structuration ».
 
 #### Critères supprimés
 
@@ -237,21 +237,21 @@ Le critère d’évaluation de la validité du code source et celui d’évaluat
 
 ### Structuration de l’information
 
-Le critère des titres a été divisé en deux critères [9.1](criteres.html#critere-9-1) et [9.2](criteres.html#critere-9-2)distincts (pour répondre à l’objectif d’alignement avec les critères de la norme). Les exigences restent les mêmes.
+Le critère des titres a été divisé en deux critères [9.1](criteres.html#crit-9-1) et [9.2](criteres.html#crit-9-2)distincts (pour répondre à l’objectif d’alignement avec les critères de la norme). Les exigences restent les mêmes.
 
 ### Présentation de l’information
 
-Le critère [10.2](criteres.html#critere-10-2) a été reformulé pour une meilleure compréhension de l’attendu. Dans le RAWEB 1.1 on parlait de <q>« compréhensibles lorsque les feuilles de styles sont désactivées »</q>, dorénavant on demande de vérifier que <q>« l’ordre de restitution par les technologies d’assistance est cohérent »</q>. 
+Le critère [10.2](criteres.html#crit-10-2) a été reformulé pour une meilleure compréhension de l’attendu. Dans le RAWEB 1.1 on parlait de <q>« compréhensibles lorsque les feuilles de styles sont désactivées »</q>, dorénavant on demande de vérifier que <q>« l’ordre de restitution par les technologies d’assistance est cohérent »</q>. 
 
 #### Nouveaux critères
 
-Le critère [10.6](criteres.html#critere-10-6) complète le critère RAWeb [10.5](criteres.html#critere-10-5) sur l’information par la forme, taille et position et les critères d’informations par la couleur. Il transpose les attentes du critère [WCAG 1.3.3 Caractéristiques sensorielles](https://www.w3.org/Translations/WCAG22-fr/#sensory-characteristics) qui n’étaient pas explicitées jusqu’à maintenant, notamment en introduisant la notion d’[instruction pour comprendre ou utiliser le contenu](glossaire.html#instruction-pour-comprendre-ou-utiliser-le-contenu). 
+Le critère [10.6](criteres.html#crit-10-6) complète le critère RAWeb [10.5](criteres.html#crit-10-5) sur l’information par la forme, taille et position et les critères d’informations par la couleur. Il transpose les attentes du critère [WCAG 1.3.3 Caractéristiques sensorielles](https://www.w3.org/Translations/WCAG22-fr/#sensory-characteristics) qui n’étaient pas explicitées jusqu’à maintenant, notamment en introduisant la notion d’[instruction pour comprendre ou utiliser le contenu](glossaire.html#instruction-pour-comprendre-ou-utiliser-le-contenu). 
 
-Le critère [10.13](criteres.html#critere-10-13) transpose le critère des préférences utilisateurs de la norme. 
+Le critère [10.13](criteres.html#crit-10-13) transpose le critère des préférences utilisateurs de la norme. 
 
 #### Exigences déplacées 
 
-Le [10.4](criteres.html#critere-10-4) a été réécrit et ne concerne plus que l’évaluation des contenus cachés en demandant de vérifier s’ils ont ou non vocation à être ignorés. La condition 2 qui demandait de vérifier si le contenu était rendu visible sur l’action d’un composant précédent, a été supprimée. Cette exigence étant déjà couverte dans d’autres tests ([10.2.1](criteres.html#test-10-2-1) et [12.7.2](criteres.html#test-12-7-2))
+Le [10.4](criteres.html#crit-10-4) a été réécrit et ne concerne plus que l’évaluation des contenus cachés en demandant de vérifier s’ils ont ou non vocation à être ignorés. La condition 2 qui demandait de vérifier si le contenu était rendu visible sur l’action d’un composant précédent, a été supprimée. Cette exigence étant déjà couverte dans d’autres tests ([10.2.1](criteres.html#test-10-2-1) et [12.7.2](criteres.html#test-12-7-2))
 
 #### Critère supprimé
 
@@ -263,7 +263,7 @@ La thématique a fait l’objet d’une réécriture en profondeur. Toutefois, l
 
 De manière générale, comme pour les images, la rédaction des critères a été allégée pour faire porter le détail du calcul du nom accessible par l’entrée de glossaire correspondante, ceci afin d’éviter les nombreuses répétitions et les problèmes liés aux conditions des critères. Les méthodologies citent toujours les attributs en jeu dans le calcul du nom accessible pour chaque type d’élément.
 
-Les labels implicites sont maintenant une implémentation conforme pour les noms accessibles des champs de formulaire ([11.1](criteres.html#critere-11-1)). 
+Les labels implicites sont maintenant une implémentation conforme pour les noms accessibles des champs de formulaire ([11.1](criteres.html#crit-11-1)). 
 
 #### Nouveaux tests
 
@@ -279,7 +279,7 @@ Le test [11.17.1](criteres.html#test-11-17-1) évalue la pertinence des messages
 
 #### Exigences modifiées
 
-Le critère [11.20](criteres.html#critere-11-20) étend les obligations des « données personnelles » aux « données contrôlables par l’utilisateur » (une entrée de glossaire vient expliciter cette évolution : [Données contrôlables par l’utilisateur](glossaire.html#donnees-controlables-par-l-utilisateur)).
+Le critère [11.20](criteres.html#crit-11-20) étend les obligations des « données personnelles » aux « données contrôlables par l’utilisateur » (une entrée de glossaire vient expliciter cette évolution : [Données contrôlables par l’utilisateur](glossaire.html#donnees-controlables-par-l-utilisateur)).
 
 #### Tests supprimés
 
@@ -287,7 +287,7 @@ Les tests relatifs à la présence des attributs `aria-required="true"`, `requir
 
 ### Navigation
 
-Le critère [12.1](criteres.html#critere-12-1) a été enrichi pour permettre plus de combinaisons de systèmes de navigation qu’il ne l’autorisait avant.
+Le critère [12.1](criteres.html#crit-12-1) a été enrichi pour permettre plus de combinaisons de systèmes de navigation qu’il ne l’autorisait avant.
 
 #### Nouveaux tests
 
@@ -299,19 +299,19 @@ Le test [12.4.6](criteres.html#test-12-4-6) finalise la transposition du critèr
 
 #### Nouveau critère
 
-Le critère [13.11](criteres.html#critere-13-11) ajoute une obligation d’identification aux CAPTCHA (RAWEB 1.1 n’avait d’exigence que pour les CAPTCHA image, mais aucune exigence pour les autres formes de CAPTCHA plus complexes).
+Le critère [13.11](criteres.html#crit-13-11) ajoute une obligation d’identification aux CAPTCHA (RAWEB 1.1 n’avait d’exigence que pour les CAPTCHA image, mais aucune exigence pour les autres formes de CAPTCHA plus complexes).
 
-Les critères [13.9](criteres.html#critere-13-9) (actions simultanées), [13.19](criteres.html#critere-13-19) (répétition de touches) et [13.20](criteres.html#critere-13-20) (délai de la double frappe) sont ajoutés suite à la mise à jour de la norme.
+Les critères [13.9](criteres.html#crit-13-9) (actions simultanées), [13.19](criteres.html#crit-13-19) (répétition de touches) et [13.20](criteres.html#crit-13-20) (délai de la double frappe) sont ajoutés suite à la mise à jour de la norme.
 
 #### Exigences modifiées
 
-Le champ d’application du critère [13.3](criteres.html#critere-13-3) a été restreint aux contenus dont le mouvement ou le clignotement est déclenché automatiquement. La durée inférieure ou égale à 5 secondes n’est plus une condition de conformité, mais entre maintenant dans le champ d’application (un cas particulier est ajouté).
+Le champ d’application du critère [13.3](criteres.html#crit-13-3) a été restreint aux contenus dont le mouvement ou le clignotement est déclenché automatiquement. La durée inférieure ou égale à 5 secondes n’est plus une condition de conformité, mais entre maintenant dans le champ d’application (un cas particulier est ajouté).
 
-Le critère [13.13](criteres.html#critere-13-13) évolue et ne permet plus de valider une méthode alternative qui reposerait sur une autre caractéristique biologique.
+Le critère [13.13](criteres.html#crit-13-13) évolue et ne permet plus de valider une méthode alternative qui reposerait sur une autre caractéristique biologique.
 
 ### Information sur les produits et services (anciennement Documentation et fonctionnalités d’accessibilité)
 
-Le critère qui évaluait la conformité de toute documentation est supprimé. Il est remplacé par les critères [14.2](criteres.html#critere-14-2) et [14.3](criteres.html#critere-14-3), qui évaluent la conformité des informations sur les produits et les services, uniquement.
+Le critère qui évaluait la conformité de toute documentation est supprimé. Il est remplacé par les critères [14.2](criteres.html#crit-14-2) et [14.3](criteres.html#crit-14-3), qui évaluent la conformité des informations sur les produits et les services, uniquement.
 
 ### Outils d’édition
 

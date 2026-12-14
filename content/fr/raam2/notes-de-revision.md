@@ -67,15 +67,15 @@ L’ensemble du référentiel a été réécrit pour s’aligner avec les appell
 
 ### Introduction d’un principe général sur les alternatives
 
-La méthodologie généralise la possibilité de recourir à une [alternative à une partie du contenu (contenu alternatif)](methodologie.html/#alternative-a-une-partie-du-contenu-contenu-alternatif).
+La méthodologie généralise la possibilité de recourir à une [alternative à une partie du contenu (contenu alternatif)](methodo-test.html#alternative-a-une-partie-du-contenu-contenu-alternatif).
 
 ### 5 nouveaux critères issus des critères de succès WCAG 2.2
 
-- [8.6](raam2-poc.html#critere-8-6) (WCAG 2.4.11) Chaque composant d’interface pouvant être recouvert par du contenu créé par l’auteur est-il au moins partiellement visible lorsqu’il reçoit le focus du clavier ?
-- [8.10](raam2-poc.html#critere-8-10) (WCAG 2.5.8) Chaque cible a-t-elle une taille d’au moins 24 par 24 pixels CSS pour tout dispositif de pointage (hors cas particuliers) ?
-- [9.16](raam2-poc.html#critere-9-16) (WCAG 3.3.7) Chaque saisie d’information redondante, dans un même processus, est-elle facilitée (hors cas particuliers) ?
-- [11.6](raam2-poc.html#critere-11-6) (WCAG 2.5.7) Dans chaque écran, les fonctionnalités utilisables ou disponibles au moyen d’un mouvement de glissement peuvent-elles être également disponibles au moyen d’un geste simple (hors cas particuliers) ?
-- [11.14](raam2-poc.html#critere-11-14) (WCAG 3.3.8) Pour chaque étape d’un processus d’authentification, aucun test cognitif n’est requis, à moins que le test réponde à l’une des exigences suivantes. Cette règle est-elle respectée ?
+- [8.6](criteres.html#crit-8-6) (WCAG 2.4.11) Chaque composant d’interface pouvant être recouvert par du contenu créé par l’auteur est-il au moins partiellement visible lorsqu’il reçoit le focus du clavier ?
+- [8.10](criteres.html#crit-8-10) (WCAG 2.5.8) Chaque cible a-t-elle une taille d’au moins 24 par 24 pixels CSS pour tout dispositif de pointage (hors cas particuliers) ?
+- [9.16](criteres.html#crit-9-16) (WCAG 3.3.7) Chaque saisie d’information redondante, dans un même processus, est-elle facilitée (hors cas particuliers) ?
+- [11.6](criteres.html#crit-11-6) (WCAG 2.5.7) Dans chaque écran, les fonctionnalités utilisables ou disponibles au moyen d’un mouvement de glissement peuvent-elles être également disponibles au moyen d’un geste simple (hors cas particuliers) ?
+- [11.14](criteres.html#crit-11-14) (WCAG 3.3.8) Pour chaque étape d’un processus d’authentification, aucun test cognitif n’est requis, à moins que le test réponde à l’une des exigences suivantes. Cette règle est-elle respectée ?
 
 Note : le critère WCAG 3.2.6 Aide cohérente ne s’applique pas en contexte mobile.
 
@@ -91,7 +91,7 @@ Le RAAM 2 généralise l’évaluation de la description accessible des images 
 
 ### Couleurs
 
-Le critère de l’information par la couleur a été divisé en deux critères [2.1](criteres.html#critere-2-1) et [2.2](criteres.html#critere-2-2) distincts (pour répondre à l’objectif d’alignement avec les critères de la norme). Les exigences restent les mêmes.
+Le critère de l’information par la couleur a été divisé en deux critères [2.1](criteres.html#crit-2-1) et [2.2](criteres.html#crit-2-2) distincts (pour répondre à l’objectif d’alignement avec les critères de la norme). Les exigences restent les mêmes.
 
 Le critère qui évalue les liens en environnement de texte, dans la thématique « Présentation » du RAWEB 1.1, intègre le critère 2.1 en tant que test. L’exigence reste la même.
 
@@ -99,55 +99,55 @@ Le critère qui évalue les liens en environnement de texte, dans la thématique
 
 #### Nouveau critère 
 
-Le critère [4.8](criteres.html#critere-3-8) est ajouté pour évaluer la synchronisation de l’audiodescription.
+Le critère [4.8](criteres.html#crit-3-8) est ajouté pour évaluer la synchronisation de l’audiodescription.
 
 #### Nouveau test 
 
-Les critères évaluant la présence d’une audiodescription ([3.6](criteres.html#critere-3-6) et [3.7](criteres.html#critere-3-7)) évoluent. Un nouveau test (3.6.2) est ajouté qui autorise, dans le cas d’un <q>« média temporel synchronisé pré-enregistré dont l’accès aux informations visuelles importantes ne dépend pas de la temporalité de la vidéo »</q> de proposer une alternative texte au contenu visible dans la vidéo, plutôt qu’une audiodescription (en application de la technique WCAG [G203](https://www.w3.org/WAI/WCAG22/Techniques/general/G203)). Le test 3.7.2 en évalue la pertinence.
+Les critères évaluant la présence d’une audiodescription ([3.6](criteres.html#crit-3-6) et [3.7](criteres.html#crit-3-7)) évoluent. Un nouveau test (3.6.2) est ajouté qui autorise, dans le cas d’un <q>« média temporel synchronisé pré-enregistré dont l’accès aux informations visuelles importantes ne dépend pas de la temporalité de la vidéo »</q> de proposer une alternative texte au contenu visible dans la vidéo, plutôt qu’une audiodescription (en application de la technique WCAG [G203](https://www.w3.org/WAI/WCAG22/Techniques/general/G203)). Le test 3.7.2 en évalue la pertinence.
 
 #### Exigences modifiées
 
-Dans le RAAM 1.1, il était demandé la présence d’une piste de sous-titres vocalisés. L’exigence de la norme a évolué, ainsi le critère [3.14](criteres.html#critere-3-14) ne réclame plus une telle implémentation, mais attend simplement que si une telle piste de vocalisation des sous-titres est présente, elle puisse être lancée par les utilisateurs.
+Dans le RAAM 1.1, il était demandé la présence d’une piste de sous-titres vocalisés. L’exigence de la norme a évolué, ainsi le critère [3.14](criteres.html#crit-3-14) ne réclame plus une telle implémentation, mais attend simplement que si une telle piste de vocalisation des sous-titres est présente, elle puisse être lancée par les utilisateurs.
 
-Dans le critère [3.15](criteres.html#critere-3-15) <q>« La séquence sonore a une durée inférieure ou égale à 3 secondes »</q> n’est plus une condition de conformité, et devient un critère d’applicabilité du critère. Un cas particulier est donc ajouté <q>« Le critère ne s’applique pas lorsque le son déclenché automatiquement a une durée inférieure ou égale à 3 secondes »</q>.
+Dans le critère [3.15](criteres.html#crit-3-15) <q>« La séquence sonore a une durée inférieure ou égale à 3 secondes »</q> n’est plus une condition de conformité, et devient un critère d’applicabilité du critère. Un cas particulier est donc ajouté <q>« Le critère ne s’applique pas lorsque le son déclenché automatiquement a une durée inférieure ou égale à 3 secondes »</q>.
 
-Le critère [3.9](criteres.html#critere-3-9) n’évalue plus la présence d’une audiodescription que pour pour les médias synrchonisés (et le critère [3.10](criteres.html#critere-3-10) la pertinence de l’audiodescription uniquement pour les médias synrchonisés). En effet, les médias seulement vidéo peuvent être accompagnés d’une transcription textuelle ou d’une audiodescription (déjà évaluée sur les critères [3.2](criteres.html#critere-3-2) et [3.3](criteres.html#critere-3-3)), une seule des deux suffit. L’audiodescription n’est requise que pour les médias synchronisés.
+Le critère [3.9](criteres.html#crit-3-9) n’évalue plus la présence d’une audiodescription que pour pour les médias synrchonisés (et le critère [3.10](criteres.html#crit-3-10) la pertinence de l’audiodescription uniquement pour les médias synrchonisés). En effet, les médias seulement vidéo peuvent être accompagnés d’une transcription textuelle ou d’une audiodescription (déjà évaluée sur les critères [3.2](criteres.html#crit-3-2) et [3.3](criteres.html#crit-3-3)), une seule des deux suffit. L’audiodescription n’est requise que pour les médias synchronisés.
 
 #### Conditions supprimées
 
-Le contrôle du son est supprimé des fonctionnalités nécessaires à un lecteur multimédia pour être évalué conforme ([3.16](criteres.html#critere-3-16)). Le contrôle du son dans les WCAG est une obligation restreinte aux sons déclenchés automatiquement. 
+Le contrôle du son est supprimé des fonctionnalités nécessaires à un lecteur multimédia pour être évalué conforme ([3.16](criteres.html#crit-3-16)). Le contrôle du son dans les WCAG est une obligation restreinte aux sons déclenchés automatiquement. 
 
 ### Composants d’interface
 
 #### Nouveaux critères
 
-Le critère [5.3](criteres.html#critere-5-3) fait partie d’une transposition plus générale du critère WCAG [3.2.4 Identification cohérente](https://www.w3.org/Translations/WCAG22-fr/#consistent-identification) dans le RAAM 2. Il vient évaluer la cohérence des composants d’interface répétés dans les ensembles de pages.
+Le critère [5.3](criteres.html#crit-5-3) fait partie d’une transposition plus générale du critère WCAG [3.2.4 Identification cohérente](https://www.w3.org/Translations/WCAG22-fr/#consistent-identification) dans le RAAM 2. Il vient évaluer la cohérence des composants d’interface répétés dans les ensembles de pages.
 
-Le critère des changements de contexte a été divisé en deux critères ([5.7](criteres.html#critere-5-7) et [5.8](criteres.html#critere-5-8)) pour respecter les conditions de conformité définies dans les WCAG. En effet, les deux types de changements de contexte (au changement de valeur et à la prise de focus) ont toujours été mêlés dans un seul critère et les mêmes conditions de conformité permise. Or, elles sont différentes. 
+Le critère des changements de contexte a été divisé en deux critères ([5.7](criteres.html#crit-5-7) et [5.8](criteres.html#crit-5-8)) pour respecter les conditions de conformité définies dans les WCAG. En effet, les deux types de changements de contexte (au changement de valeur et à la prise de focus) ont toujours été mêlés dans un seul critère et les mêmes conditions de conformité permise. Or, elles sont différentes. 
 
-Le critère [5.12](criteres.html#critere-5-12) évalue la mise à disposition de certaines actions au travers des menus de commandes des technologies d’assistance. Le critère [5.13](criteres.html#critere-5-13) en évalue l’application effective dans l’application.
+Le critère [5.12](criteres.html#crit-5-12) évalue la mise à disposition de certaines actions au travers des menus de commandes des technologies d’assistance. Le critère [5.13](criteres.html#crit-5-13) en évalue l’application effective dans l’application.
 
-Enfin, les critères [5.14](criteres.html#critere-5-14) et [5.15](criteres.html#critere-5-15) prennent en charge l’évaluation de la compatibilité avec les technologies d’assistance du point d’insertion et de ses fonctionnalités associées.
+Enfin, les critères [5.14](criteres.html#crit-5-14) et [5.15](criteres.html#crit-5-15) prennent en charge l’évaluation de la compatibilité avec les technologies d’assistance du point d’insertion et de ses fonctionnalités associées.
 
 #### Exigences modifiées
 
-Le [5.3](criteres.html#critere-5-3)  étend l’obligation de la cohérence des composants d’interface répétés, à l’évaluation de leur intitulé visible (en plus de leur nom accessible), et le [5.3.3](criteres.html#test-11-6-3) évalue la cohérence des éléments graphiques lorsqu’ils sont les seuls à identifier les champs.
+Le [5.3](criteres.html#crit-5-3)  étend l’obligation de la cohérence des composants d’interface répétés, à l’évaluation de leur intitulé visible (en plus de leur nom accessible), et le [5.3.3](criteres.html#test-5-3-3) évalue la cohérence des éléments graphiques lorsqu’ils sont les seuls à identifier les champs.
 
 ### Éléments obligatoires
 
-Dans RAWeb 1.1, aucun critère n’évaluait le titre d’un écran. Suite à la mise à jour de la norme, les critères [6.2](criteres.html#critere-6-2) et [6.3](criteres.html#critere-6-3) les prennent maintenant en compte.
+Dans RAWeb 1.1, aucun critère n’évaluait le titre d’un écran. Suite à la mise à jour de la norme, les critères [6.2](criteres.html#crit-6-2) et [6.3](criteres.html#crit-6-3) les prennent maintenant en compte.
 
 ### Structuration de l’information
 
-Le critère des titres a été divisé en deux critères [7.1](criteres.html#critere-7-1) et [7.2](criteres.html#critere-7-2)distincts (pour répondre à l’objectif d’alignement avec les critères de la norme). Les exigences restent les mêmes.
+Le critère des titres a été divisé en deux critères [7.1](criteres.html#crit-7-1) et [7.2](criteres.html#crit-7-2)distincts (pour répondre à l’objectif d’alignement avec les critères de la norme). Les exigences restent les mêmes.
 
 ### Présentation de l’information
 
-Le critère [8.3](criteres.html#critere-8-3) complète le critère RAAM [8.4](criteres.html#critere-8-4) sur l’information par la forme, taille et position et les critères d’informations par la couleur. Il transpose les attentes du critère [WCAG 1.3.3 Caractéristiques sensorielles](https://www.w3.org/Translations/WCAG22-fr/#sensory-characteristics) qui n’étaient pas explicitées jusqu’à maintenant, notamment en introduisant la notion d’[instruction pour comprendre ou utiliser le contenu](glossaire.html#instruction-pour-comprendre-ou-utiliser-le-contenu). 
+Le critère [8.3](criteres.html#crit-8-3) complète le critère RAAM [8.4](criteres.html#crit-8-4) sur l’information par la forme, taille et position et les critères d’informations par la couleur. Il transpose les attentes du critère [WCAG 1.3.3 Caractéristiques sensorielles](https://www.w3.org/Translations/WCAG22-fr/#sensory-characteristics) qui n’étaient pas explicitées jusqu’à maintenant, notamment en introduisant la notion d’[instruction pour comprendre ou utiliser le contenu](glossaire.html#instruction-pour-comprendre-ou-utiliser-le-contenu). 
 
-Le critère [8.8](criteres.html#critere-8-8) est ajouté pour évaluer l’application des propriétés d’espacements et le critère [8.9](criteres.html#critere-8-9) pour évaluer l’affichage dans une fenêtre de 320px. Ces critères étaient déjà présents dans la version 3 de la norme mais n’avaient pas été transposés dans le RAAM 1.1 parce qu’ils avaient été jugés difficilement testables.
+Le critère [8.8](criteres.html#crit-8-8) est ajouté pour évaluer l’application des propriétés d’espacements et le critère [8.9](criteres.html#crit-8-9) pour évaluer l’affichage dans une fenêtre de 320px. Ces critères étaient déjà présents dans la version 3 de la norme mais n’avaient pas été transposés dans le RAAM 1.1 parce qu’ils avaient été jugés difficilement testables.
 
-Le critère [8.11](criteres.html#critere-8-11) transpose le nouveau critère de la norme concernant les préférences utilisateurs de la norme. 
+Le critère [8.11](criteres.html#crit-8-11) transpose le nouveau critère de la norme concernant les préférences utilisateurs de la norme. 
 
 ### Formulaires
 
@@ -165,31 +165,31 @@ Le test [9.11.1](criteres.html#test-9-11-1) évalue la pertinence des messages d
 
 #### Exigences modifiées
 
-Le critère [9.14](criteres.html#critere-9-14) étend les obligations des « données personnelles » aux « données contrôlables par l’utilisateur » (une entrée de glossaire vient expliciter cette évolution : [Données contrôlables par l’utilisateur](glossaire.html#donnees-controlables-par-l-utilisateur)).
+Le critère [9.14](criteres.html#crit-9-14) étend les obligations des « données personnelles » aux « données contrôlables par l’utilisateur » (une entrée de glossaire vient expliciter cette évolution : [Données contrôlables par l’utilisateur](glossaire.html#donnees-controlables-par-l-utilisateur)).
 
 ### Consultation
 
 #### Nouveau critère
 
-Le critère [11.11](criteres.html#critere-11-11) ajoute une obligation d’identification aux CAPTCHA (RAAM 1.1 n’avait d’exigence que pour les CAPTCHA image, mais aucune exigence pour les autres formes de CAPTCHA plus complexes).
+Le critère [11.11](criteres.html#crit-11-11) ajoute une obligation d’identification aux CAPTCHA (RAAM 1.1 n’avait d’exigence que pour les CAPTCHA image, mais aucune exigence pour les autres formes de CAPTCHA plus complexes).
 
-Le critère [11.20](criteres.html#critere-11-20) (délai de la double frappe) est ajouté suite à la mise à jour de la norme.
+Le critère [11.20](criteres.html#crit-11-20) (délai de la double frappe) est ajouté suite à la mise à jour de la norme.
 
 #### Exigences modifiées
 
-Le champ d’application du critère [11.3](criteres.html#critere-11-3) a été restreint aux contenus dont le mouvement ou le clignotement est déclenché automatiquement. La durée inférieure ou égale à 5 secondes n’est plus une condition de conformité, mais entre maintenant dans le champ d’application (un cas particulier est ajouté).
+Le champ d’application du critère [11.3](criteres.html#crit-11-3) a été restreint aux contenus dont le mouvement ou le clignotement est déclenché automatiquement. La durée inférieure ou égale à 5 secondes n’est plus une condition de conformité, mais entre maintenant dans le champ d’application (un cas particulier est ajouté).
 
-Le critère [11.13](criteres.html#critere-11-13) évolue et ne permet plus de valider une méthode alternative qui reposerait sur une autre caractéristique biologique.
+Le critère [11.13](criteres.html#crit-11-13) évolue et ne permet plus de valider une méthode alternative qui reposerait sur une autre caractéristique biologique.
 
 ### Information sur les produits et services (anciennement Documentation et fonctionnalités d’accessibilité)
 
-Le critère qui évaluait la conformité de toute documentation est supprimé. Il est remplacé par les critères [12.2](criteres.html#critere-12-2) et [12.3](criteres.html#critere-12-3), qui évaluent la conformité des informations sur les produits et les services, uniquement.
+Le critère qui évaluait la conformité de toute documentation est supprimé. Il est remplacé par les critères [12.2](criteres.html#crit-12-2) et [12.3](criteres.html#crit-12-3), qui évaluent la conformité des informations sur les produits et les services, uniquement.
 
 ### Outils d’édition
 
 Aucune évolution notable, les exigences restent les mêmes.
 
-La norme introduit un nouveau critère concernant la compatibilité avec les technologie d’assistance, des informations liées à la présentation des textes dans les interfaces d’édition. Cette exigence est introduits dans la thématique des outils d’édition avec le critère [13.6](criteres.html#critere-13-6).
+La norme introduit un nouveau critère concernant la compatibilité avec les technologie d’assistance, des informations liées à la présentation des textes dans les interfaces d’édition. Cette exigence est introduits dans la thématique des outils d’édition avec le critère [13.6](criteres.html#crit-13-6).
 
 ### Services d’assistance
 

@@ -7,7 +7,7 @@
 		- la présence des actions directement depuis le rotor, 
 		- sinon sélectionner « Actions », puis glisser un doigt vers le haut ou vers le bas pour faire défiler les actions disponibles. 
 	1. Vérifier que toutes les actions identifiées sont atteignables.
-1. Connecter un **clavier externe** (et [paramétrer la navigation au clavier](methodo-test.md#clavier-externe)).
+1. Connecter un **clavier externe** (et [paramétrer la navigation au clavier](methodo-test.html#clavier-externe)).
 	1. Naviguer jusqu’au composant.
 	1. Activer le raccourci <kbd>Tab</kbd>+<kbd>Z</kbd> et vérifier que la liste des actions disponibles s’affiche.
 1. Si c’est le cas, **le critère est validé**.
@@ -20,7 +20,7 @@
 	1. Utiliser le menu des commandes de lecture et sélectionner « Actions ».
 	1. Glisser un doigt vers le haut ou vers le bas pour faire défiler les actions disponibles.
 	1. Vérifier que toutes les actions identifiées sont atteignables.
-1. Connecter un **clavier externe** et [paramétrer la navigation au clavier](methodo-test.md#clavier-externe) (vérifier que « Sélection automatique » est désactivé dans les paramètres de [Switch Access]{lang=en}, sinon l’affichage des actions pourrait ne pas se faire).
+1. Connecter un **clavier externe** et [paramétrer la navigation au clavier](methodo-test.html#clavier-externe) (vérifier que « Sélection automatique » est désactivé dans les paramètres de [Switch Access]{lang=en}, sinon l’affichage des actions pourrait ne pas se faire).
 	1. Naviguer jusqu’au composant.
 	1. Activer <kbd>Entrée</kbd> et vérifier que la liste des actions disponibles s’affiche.
 1. Si c’est le cas, **le critère est validé**.

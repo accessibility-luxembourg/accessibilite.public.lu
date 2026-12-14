@@ -7,7 +7,7 @@
 	1. Sélectionner une à une chacune des actions.
 	1. Déclencher les actions en effectuant un double tap.
 	1. Vérifier qu’elles produisent les effets attendus.
-1. Connecter un **clavier externe** (et [paramétrer la navigation au clavier](methodo-test.md#clavier-externe)) et naviguer jusqu’aux composants permettant d’accéder aux actions identifiées au {% crit 5.12 %}.
+1. Connecter un **clavier externe** (et [paramétrer la navigation au clavier](methodo-test.html#clavier-externe)) et naviguer jusqu’aux composants permettant d’accéder aux actions identifiées au {% crit 5.12 %}.
 	1. Activer le raccourci <kbd>Tab</kbd>+<kbd>Z</kbd> pour afficher la liste des actions disponibles.
 	1. Activer chacune des actions une à une.
 	1. Vérifier qu’elles produisent les effets attendus.
@@ -21,7 +21,7 @@
 	1. Sélectionner une à une chacune des actions.
 	1. Déclencher les actions en effectuant un double tap.
 	1. Vérifier qu’elles produisent les effets attendus.
-1. Connecter un **clavier externe** (et [paramétrer la navigation au clavier](methodo-test.md#clavier-externe)) (vérifier que « Sélection automatique » est désactivé dans les paramètres de [Switch Access]{lang=en}, sinon l’affichage des actions pourrait ne pas se faire) et naviguer jusqu’aux composants permettant d’accéder aux actions identifiées au {% crit 5.12 %}.
+1. Connecter un **clavier externe** (et [paramétrer la navigation au clavier](methodo-test.html#clavier-externe)) (vérifier que « Sélection automatique » est désactivé dans les paramètres de [Switch Access]{lang=en}, sinon l’affichage des actions pourrait ne pas se faire) et naviguer jusqu’aux composants permettant d’accéder aux actions identifiées au {% crit 5.12 %}.
 	1. Naviguer jusqu’au composant.
 	1. Activer <kbd>Entrée</kbd> pour afficher la liste des actions disponiblese.
 	1. Activer chacune des actions une à une.
