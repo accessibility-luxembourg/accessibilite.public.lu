@@ -1,3 +1,3 @@
 ---
-title: Dans chaque écran, les fonctionnalités activables par la réalisation d’actions simultanées sont-elles activables sans actions simultanées (hors cas particuliers) ?
+title: Dans chaque écran, lles fonctionnalités nécessitant la réalisation d’actions simultanées disposent-elles d’une alternative sans action simultanée (hors cas particuliers) ?
 ---

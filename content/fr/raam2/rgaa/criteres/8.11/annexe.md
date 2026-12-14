@@ -5,7 +5,10 @@ RAAM1.1: N/A
 
 #### Cas particuliers
 
-Le critère ne s’applique pas lorsqu’une propriété de présentation spécifique est [essentielle](#essentiel).
+Le critère ne s’applique pas : 
+
+- aux éléments dont l’affichage est géré par la plateforme sans aucune modification par l’auteur ;
+- lorsque le non-respect des préférences de l'utilisateur est [essentiel](#essentiel) au contenu ou à la fonctionnalité.
 
 #### Notes techniques
 

@@ -15,7 +15,7 @@ Exemples d’outils d’édition :
 - application permettant d’éditer et de contrôler le contenu de sites web ou application, par exemple, les CMS (*Content Management System*{lang=en}), LMS (*Learning Management System*{lang=en}), LCMS (*Learning Content Management System*{lang="en"}), agrégateur de contenus ;
 - application permettant de créer des documents bureautiques (par exemple pour une diffusion au format PDF) ;
 - outils d’édition multimédia ;
-- application permettant la création d’applications web ;
+- application permettant la création d’applications web ou mobile ;
 - application permettant l’édition de code ;
 - application permettant d’exporter au format d’une technologie web (par exemple, un logiciel qui permet de sauvegarder en HTML) ;
 - application qui génère du contenu sur la base de gabarits, scripts, ligne de commande, etc. ;

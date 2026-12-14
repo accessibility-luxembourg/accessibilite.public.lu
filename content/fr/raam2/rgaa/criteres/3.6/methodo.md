@@ -1,6 +1,6 @@
 ###### iOS et Android
 
-1. Repérer dans l’écran les médias temporels seulement vidéo pré-enregistrés et les médias temporels synchronisés pré-enregistrés qui nécessitent une audiodescription.
+1. Repérer dans l’écran les médias temporels synchronisés pré-enregistrés qui nécessitent une audiodescription.
 1. Pour chaque média temporel seulement vidéo pré-enregistré, vérifier la présence : 
 	- soit d’une audiodescription synchronisée ;
 	- soit d’une [version alternative](#contenu-alternatif) avec une audiodescription synchronisée adjacente ou accessible via un composant adjacent (un bouton ou un lien).

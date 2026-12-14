@@ -8,3 +8,7 @@ APPT: 1.2.2
 #### Cas particuliers
 
 Voir les cas particuliers du {% crit 3.2 %}.
+
+#### Notes techniques
+
+La pertinence des sous-titres automatiques générés par certaines plateformes doit être évaluée. 

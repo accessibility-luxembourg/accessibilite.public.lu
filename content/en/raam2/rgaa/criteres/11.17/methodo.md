@@ -11,7 +11,7 @@
 4. Sinon, vérifier que le fichier en téléchargement respecte les [règles d’accessibilité](#regles-d-accessibilite-numerique) relatives à son format.
 5. Si c’est le cas, **le critère est validé**.
 
-Note au sujet de Microsoft Office : le logiciel offre un vérificateur d’accessibilité en standard (accessible via le menu « Fichier > Informations > Vérifier la présence de problèmes > Vérifier l’accessibilité »). Ce vérificateur peut être considérablement amélioré via le <span lang="en">plugin Word Accessibility</span> (voir dans la section Outils). Ce plugin ne fonctionne que sur Windows. Sur Mac, le contrôle doit se faire manuellement.
+Note au sujet de Microsoft Office : le logiciel offre un vérificateur d’accessibilité en standard (accessible via le menu « Fichier > Informations > Vérifier la présence de problèmes > Vérifier l’accessibilité »). Ce vérificateur peut être considérablement amélioré via le <span lang="en">plugin Word Accessibility</span>. Ce plugin ne fonctionne que sur Windows. Sur Mac, le contrôle doit se faire manuellement.
 
 Note au sujet de LibreOffice : le logiciel offre un vérificateur d’accessibilité en standard, accessible via le menu « <span lang="en">Tools > Accessibility Check</span> ». 
 

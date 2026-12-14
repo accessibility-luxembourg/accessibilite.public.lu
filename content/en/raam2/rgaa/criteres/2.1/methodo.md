@@ -8,7 +8,7 @@
 	1. Pour chacun, vérifier que la visibilité du focus telle que définie au niveau du système est préservée sur ces éléments.
 	1. Sinon, activer le logiciel **Colour Contrast Analyser**{lang=en} sur l’ordinateur et capturer les couleurs du texte environnant et du composant interactif sur le terminal mobile, soit :  
 		- en [diffusant l’écran du terminal mobile sur l’ordinateur](methodo-test.md#diffuser-l-ecran-du-terminal-mobile) ;
-		- en réalisant des [captures d’écran](methodo-test.md#realiser-des-captures-d-ecran) des éléments à évaluer (et en les important sur l’ordinateur).
+		- en réalisant des [captures d’écran](methodo-test.md#realiser-des-captures-d-ecran) des éléments à évaluer puis en les important sur l’ordinateur.
 	1. Vérifier que le contraste entre la couleur de police du composant et la couleur de police du texte environnant est de 3:1, au moins.
 	1. Connecter une **souris**.
 	1. Pour chacun, vérifier que le survol des composants interactifs en environnement de texte est signalé par un autre moyen que la couleur (mise en gras, soulignement par exemple).

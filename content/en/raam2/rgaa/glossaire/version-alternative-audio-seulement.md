@@ -1,5 +1,6 @@
 ---
 title: Version alternative « audio seulement »
+RAAM1.1: version-alternative-audio-seulement
 ---
 
 Une version « audio seulement » est une version sonore, sous la forme d’un simple fichier au format MP3 par exemple, utilisée comme alternative à une vidéo seulement (vidéo sans information sonore). Les seuls utilisateurs impactés par l’accessibilité étant les personnes aveugles, qui ne peuvent pas voir la vidéo, il est acceptable de proposer en alternative une version sonore.

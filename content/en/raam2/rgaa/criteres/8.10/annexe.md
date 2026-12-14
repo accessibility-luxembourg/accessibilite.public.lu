@@ -7,9 +7,12 @@ APPT: 2.5.8
 
 #### Cas particuliers
 
-Le critère ne s’applique pas aux éléments suivants :
+Le critère ne s’applique pas dans les conditions suivantes :
 
-* La fonction peut être réalisée grâce à un élément de contrôle différent sur le même écran, et qui satisfait à ce critère.
+* Une cible dont la fonction associée peut être réalisée grâce à un élément de contrôle différent sur le même écran, et qui satisfait à ce critère. Par exemple, une interface de réservation propose :
+  - Un calendrier avec des boutons de taille réduite (20 par 20 pixels).
+  - Un champ de saisie de date d’au moins 24 par 24px CSS permet de saisir directement la date souhaitée.
+  - L’utilisateur peut sélectionner une date en la sélectionnant dans le calendrier ou en la saisissant dans le champ.
 * La cible se trouve dans une phrase, ou bien sa taille est limitée par la hauteur de ligne du texte non ciblé.
 * La taille de la cible est déterminée par les styles natifs de la plateforme sans aucune modification par l’auteur.
 * Une présentation spécifique de la cible est [essentielle](#essentiel) ou est légalement requise pour transmettre l’information.

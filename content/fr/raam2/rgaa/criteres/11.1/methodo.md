@@ -3,7 +3,7 @@
 1. Repérer dans l’écran : 
 	- les rafraîchissements initiés pour un écran complet ; 
 	- les redirections automatiques initiées avec un délai ; 
-	- les procédés limitant le temps d’une session (par exemple, une session connectée, un panier d’achats sur un site de vente en ligne).
+	- les procédés limitant le temps d’une session (par exemple, une session connectée, un panier d’achats sur une application de vente en ligne).
 1. Pour chacun, vérifier que :
 	- Soit la présence d’un mécanisme permet à l’utilisateur de stopper et de relancer le rafraîchissement, la redirection ou la limite de session (par exemple, un bouton à bascule permettant à l’utilisateur d’activer ou désactiver).
 	- Soit la présence d’un mécanisme permet à l’utilisateur d’augmenter : 

@@ -13,8 +13,8 @@ Lorsque l’application est destinée à un public dont l’équipement est maî
 <table>
 	<caption>Environnement de test Terminal mobile</caption>
 	<tr>
-		<th scope="col">iOS (dernière version ou version précédente)</th>
-		<th scope="col">Android (dernière version ou version précédente)</th>
+		<th scope="col">iOS (version attendue : version stable la plus récente ou l'une des deux versions majeures précédentes)</th>
+		<th scope="col">Android (version attendue : version stable la plus récente ou l'une des deux versions majeures précédentes)</th>
 	</tr>
 	<tr>
 		<td>VoiceOver</td>

@@ -49,7 +49,7 @@ Pour valider ces critères, il convient de définir un environnement de test (ou
 
 Pour réaliser les tests d’évaluation dans le cadre du RAAM, il est nécessaire de prendre en compte l’[environnement de test du RAAM pour l’évaluation d’applications mobiles](./environnement.md).
 
-Cet environnement de test minimal peut être complété, le cas échéant, par des solutions libres et gratuites disponibles ou par des technologies plus anciennes, en fonction de l’usage du site ou de l’application mobile. Lorsqu’il est possible de connaître la configuration des postes de travail, ainsi que le matériel utilisé, la base de référence est alors constituée des services réellement utilisés dans cet environnement.
+Cet environnement de test minimal peut être complété, le cas échéant, par des solutions libres et gratuites disponibles ou par des technologies plus anciennes, en fonction de l’usage de l’application mobile. Lorsqu’il est possible de connaître la configuration des postes de travail, ainsi que le matériel utilisé, la base de référence est alors constituée des services réellement utilisés dans cet environnement.
 
 #### Test des écrans
 
@@ -125,7 +125,6 @@ Sources :
 - [Pages complètes (Traduction en français des WCAG 2.2)](https://www.w3.org/Translations/WCAG22-fr/#cc2)
 - [Understanding Requirement 2 (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/conformance#conf-req2){lang=en}
 
-Si l’alternative porte sur tout l’écran, alors c’est le principe de version de remplacement conforme décrit ci-après qui s’applique.
 
 ### Éléments de méthodologie
 

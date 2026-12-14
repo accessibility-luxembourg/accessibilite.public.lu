@@ -17,7 +17,7 @@
 	- ou depuis la liste des paramètres d’accessibilité personnalisables, directement dans <em>Préférences > Accessibilité</em>.
 1. Activer chacune des fonctionnalités disponibles. Par exemple : 
 	- Texte en gras (<em>Préférences > Accessibilité > Taille et affichage du texte</em>) ;
-	- Texte avec contraste élevé (<em>Préférences > Accessibilité > Taille et affichage du texte</em>,) ;
+	- Texte avec contraste élevé (<em>Préférences > Accessibilité > Taille et affichage du texte</em>) ;
 	- etc. (les paramètres ne se limitent pas à la présentation, la norme évoque la taille des pointeurs par exemple).
 1. Pour chacune, vérifier leur application dans l’écran.
 1. Si c’est le cas, **le critère est validé**.

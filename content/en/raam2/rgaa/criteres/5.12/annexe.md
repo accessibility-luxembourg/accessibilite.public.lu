@@ -5,7 +5,7 @@ RAAM1.1: N/A
 
 #### Notes techniques
 
-Le critère concerne uniquement les fonctionnalités qui ne sont pas associées à un composant d’interface dans la page (par exemple, un bouton) ou qui requièrent la réalisation d’une action qui n’est pas l’action principale du composant. Les actions principales des composants sont par exemple : 
+Le critère concerne uniquement les fonctionnalités qui ne sont pas associées à un composant d’interface dans l’écran (par exemple, un bouton) ou qui requièrent la réalisation d’une action qui n’est pas l’action principale du composant. Les actions principales des composants sont par exemple : 
 
 - le simple tap ;
 - le double tap lors de la navigation avec un lecteur d’écran.

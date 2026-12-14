@@ -7,6 +7,8 @@ APPT: 2.4.11
 
 #### Notes techniques
 
+Auteur s’entend ici comme l’auteur de l’application.
+
 ##### Note 1
 
 Lorsqu’un contenu d’une interface configurable peut être repositionné par l’utilisateur, alors seules les positions initiales du contenu déplaçable sont prises en compte.

@@ -28,14 +28,14 @@ L’échantillon sur lequel est réalisé l’audit d’une application mobile p
 1. l’écran ou le processus d’authentification&nbsp;;
 1. l’écran de contact&nbsp;;
 1. les écrans qui constituent la documentation de l’application&nbsp;;
-1. au moins un écran pertinent pour chaque type de service fourni et toute autre utilisation principale prévue (ex.&nbsp;: rubriques de 1er niveau dans l’arborescence), y compris la fonctionnalité de recherche&nbsp;;
+1. au moins un écran pertinent pour chaque type de service fourni et toute autre utilisation principale prévue (ex.&nbsp;: rubriques de 1<sup>er</sup> niveau dans l’arborescence), y compris la fonctionnalité de recherche&nbsp;;
 1. au moins un document téléchargeable pertinent, le cas échéant, pour chaque type de service fourni et pour toute autre utilisation principalement prévue&nbsp;;
 1. l’ensemble des écrans constituant un processus (par exemple, un formulaire de saisie ou une transaction sur plusieurs écrans)&nbsp;;
 des exemples d’écrans ayant un aspect sensiblement distinct ou présentant un type de contenu différent (ex.&nbsp;: écran contenant des tableaux de données, des éléments multimédia, des illustrations, des formulaires, une fonctionnalité de communication en temps réel, etc.).
 
 La sélection des écrans audités ainsi que leur nombre doivent être représentatifs de l’application mobile. Le nombre de visiteurs par écran peut notamment être pris en compte lors de la constitution de l’échantillon.
 
-Enfin, s’ajoutent des écrans sélectionnés au hasard représentant au moins 10 % des écrans de l’échantillon décrit supra.
+Enfin, s’ajoutent des écrans sélectionnés au hasard représentant au moins 10 % des écrans de l’échantillon décrit supra.
 
 #### Environnement de test (ou «&nbsp;base de référence&nbsp;»)
 
@@ -49,7 +49,7 @@ Pour valider ces critères, il convient de définir un environnement de test (ou
 
 Pour réaliser les tests d’évaluation dans le cadre du RAAM, il est nécessaire de prendre en compte l’[environnement de test du RAAM pour l’évaluation d’applications mobiles](./environnement.md).
 
-Cet environnement de test minimal peut être complété, le cas échéant, par des solutions libres et gratuites disponibles ou par des technologies plus anciennes, en fonction de l’usage du site ou de l’application mobile. Lorsqu’il est possible de connaître la configuration des postes de travail, ainsi que le matériel utilisé, la base de référence est alors constituée des services réellement utilisés dans cet environnement.
+Cet environnement de test minimal peut être complété, le cas échéant, par des solutions libres et gratuites disponibles ou par des technologies plus anciennes, en fonction de l’usage de l’application mobile. Lorsqu’il est possible de connaître la configuration des postes de travail, ainsi que le matériel utilisé, la base de référence est alors constituée des services réellement utilisés dans cet environnement.
 
 #### Test des écrans
 
@@ -74,7 +74,7 @@ Les écrans sont ensuite testés au regard des critères applicables. Ces tests 
   * si l’écran fait partie d’un processus (faire une déclaration, participer à une consultation publique, prendre un rendez-vous), un critère est validé pour un écran du processus uniquement s’il est validé pour tous les écrans du processus.
 
 Certains critères ou thématiques sont applicables à l’ensemble de l’application et non à un écran particulier, il n’est donc pas nécessaire de les évaluer sur tous les écrans de l’échantillon. Dans ce cas, ils peuvent par exemple être évalués sur un seul écran de l’échantillon et être considérés comme non applicables sur tous les autres écrans. Cette méthodologie permettant de rapporter les résultats de l’évaluation de ces critères est bien entendu optionnelle. Quelle que soit la méthodologie choisie, il n’y aura pas d’impact sur le taux de conformité global de l’application. C’est notamment le cas pour les critères et thématiques suivantes&nbsp;:
-  * La thématique &laquo;&nbsp;12. Information sur les produits et service&nbsp;&raquo; 
+  * La thématique &laquo;&nbsp;12. Information sur les produits et services&nbsp;&raquo; 
   * La thématique &laquo;&nbsp;14. Services d’assistance&nbsp;&raquo;
 
 #### Taux de conformité à la norme
@@ -104,28 +104,27 @@ Ainsi, bien que la conformité de ces contenus ne soit pas requise, il reste obl
 
 - [Critère 3.15](./criteres.html#crit-3-15)&nbsp;: Chaque séquence sonore déclenchée automatiquement est-elle contrôlable par l’utilisateur&nbsp;?
 - [Critère 10.2](./criteres.html#crit-10-2)&nbsp;: Dans chaque écran, la navigation ne doit pas contenir de piège au clavier. Cette règle est-elle respectée&nbsp;?
-- [Critère 11.2](./criteres.html#crit-11-2)&nbsp;: Pour chaque écran, les mises à jour automatiques de contenu vérifient-elles une de ces conditions (hors cas particuliers) ?
-- [Critère 11.3](./criteres.html#crit-11-3)&nbsp;: Dans chaque écran, chaque contenu en mouvement ou clignotant déclenché automatiquement est-il contrôlable par l’utilisateur (hors cas particuliers) ?
-- [Critère 11.4](./criteres.html#crit-11-4)&nbsp;: Dans chaque écran, les changements brusques de luminosité ou les effets de flash sont-ils correctement utilisés ?
+- [Critère 11.2](./criteres.html#crit-11-2)&nbsp;: Pour chaque écran, les mises à jour automatiques de contenu vérifient-elles une de ces conditions (hors cas particuliers) ?
+- [Critère 11.3](./criteres.html#crit-11-3)&nbsp;: Dans chaque écran, chaque contenu en mouvement ou clignotant déclenché automatiquement est-il contrôlable par l’utilisateur (hors cas particuliers) ?
+- [Critère 11.4](./criteres.html#crit-11-4)&nbsp;: Dans chaque écran, les changements brusques de luminosité ou les effets de flash sont-ils correctement utilisés ?
 
 Le non-respect de l’un de ces critères ou tests pour l’un des types de contenus énumérés rend le ou les critères correspondants non conformes.
 
-Le principe de non-interférence est identifié dans la norme EN 301 549 dans la clause 9.6 WCAG <span lang="en">conformance requirements</span>. Bien que la norme ne propose pas de clause dédiée dans la section 11 pour les applications mobiles, les critères WCAG repris et adaptés pour les applications mobiles et concernés par le principe de non-interférence sont identifiés.
+Le principe de non-interférence est identifié dans la norme EN 301 549 dans la clause 9.6 WCAG <span lang="en">conformance requirements</span>. Bien que la norme ne propose pas de clause dédiée dans la section 11 pour les applications mobiles, les critères WCAG repris et adaptés pour les applications mobiles et concernés par le principe de non-interférence sont identifiés.
 
 #### Alternative à une partie du contenu (contenu alternatif)
 
-La conformité d’un écran d’un échantillon s’entend uniquement pour l’écran complet mais peut être atteinte **même en cas de présence de contenus non conformes, tant que ces contenus disposent d’un [contenu alternatif conforme](glossaire.html#contenu-alternatif) (mêmes informations et mêmes fonctionnalités) directement atteignable depuis l’écran concerné**.
+La conformité d’un écran d’un échantillon s’entend uniquement pour l’écran complet mais peut être atteinte **même en cas de présence de contenus non conformes, tant que ces contenus disposent d’un [contenu alternatif conforme](glossaire.html#contenu-alternatif)** (mêmes informations et mêmes fonctionnalités) directement atteignable depuis l’écran concerné.
 
 Les contenus non conformes doivent toutefois respecter au moins [le principe de non-interférence](#principe-de-non-interference)
 
-Par exemple : un composant d’interface non utilisable au clavier (par exemple, un calendrier pour sélectionner une date) qui dispose d’une alternative dans l’écran (un champ de saisie d’une date)
+Par exemple : un composant d’interface non utilisable au clavier (par exemple, un calendrier pour sélectionner une date) qui dispose d’une alternative dans l’écran (un champ de saisie d’une date)
 
-Sources : 
+Sources : 
 - [Comments on Conformance (WCAG2ICT)](https://www.w3.org/TR/wcag2ict/#comments-on-conformance){lang=en}
 - [Pages complètes (Traduction en français des WCAG 2.2)](https://www.w3.org/Translations/WCAG22-fr/#cc2)
 - [Understanding Requirement 2 (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/conformance#conf-req2){lang=en}
 
-Si l’alternative porte sur tout l’écran, alors c’est le principe de version de remplacement conforme décrit ci-après qui s’applique.
 
 ### Éléments de méthodologie
 
@@ -148,13 +147,13 @@ Nous vous renvoyons également aux documentations des éditeurs de langage et de
 #### iOS
 - [Accessibilité iOS](https://www.apple.com/fr/accessibility/)&nbsp;: description des technologies d’assistance et des fonctionnalités d’accessibilité présentes sur les systèmes iOS.
 - [Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/accessibility/overview/introduction/){lang=en}&nbsp;: Principes généraux d’accessibilité des interfaces d’applications mobiles sur iOS.
-- [Vidéos et tutoriels](https://developer.apple.com/videos/frameworks/accessibility/) &nbsp;: ensemble de vidéos offrant des démonstrations de technologies d’assistance disponibles sur iOS ou présentant des méthodes techniques de développement pour prendre en compte l’accessibilité.
+- [Vidéos et tutoriels](https://developer.apple.com/videos/frameworks/accessibility/)&nbsp;: ensemble de vidéos offrant des démonstrations de technologies d’assistance disponibles sur iOS ou présentant des méthodes techniques de développement pour prendre en compte l’accessibilité.
 
-###  Outils d’évaluation
+### Outils d’évaluation
 
 Pour évaluer les critères du référentiel, il va être utile de réaliser des tests en manipulant les paramètres et technologies d’assistance des plateformes. 
 
-Il ne s’agit pas dans cette section de fournir une documentation exhaustive ni des explications détaillées sur la prise en main de ces éléments. Néanmoins, les éléments  essentiels pour une démarche d’évaluation sont listés, en pointant vers les documentations officielles quand cela est possible et en fournissant des aides à la configuration ou compréhension si nécessaire.
+Il ne s’agit pas dans cette section de fournir une documentation exhaustive ni des explications détaillées sur la prise en main de ces éléments. Néanmoins, les éléments essentiels pour une démarche d’évaluation sont listés, en pointant vers les documentations officielles quand cela est possible et en fournissant des aides à la configuration ou compréhension si nécessaire.
 
 #### Lecteur d’écran
 
@@ -217,7 +216,7 @@ iOS permet de spécifier un style de focus pour les utilisateurs qui utilisent u
 
 ##### Android
 
-L’utilisation d’un clavier externe avec Android peut se faire de plusieurs façons, et la norme EN 301 549 n’impose pas de méthode. 
+L’utilisation d’un clavier externe avec Android peut se faire de plusieurs façons, et la norme EN 301 549 n’impose pas de méthode. 
 
 ###### Accès clavier seul
 
@@ -229,15 +228,15 @@ Vous pouvez consulter la [liste des raccourcis clavier disponibles pour Android]
 
 Si les tests ne sont pas satisfaisants, il est possible de réaliser des tests complémentaires en utilisant le service d’accessibilité [Switch Access](https://support.google.com/accessibility/android/answer/6122836?hl=fr){lang=en}. 
 
-Un guide vous permet de configurer pas à pas votre clavier externe en définissant des commutateurs, il est disponible dans <em>Préférences &gt; Accessibilité &gt; <span lanf="en">Switch Access</span> &gt; Paramètres &gt; Ouvrir le guide de configuration</em>. Vous allez associer deux actions :
+Un guide vous permet de configurer pas à pas votre clavier externe en définissant des commutateurs, il est disponible dans <em>Préférences &gt; Accessibilité &gt; <span lang="en">Switch Access</span> &gt; Paramètres &gt; Ouvrir le guide de configuration</em>. Vous allez associer deux actions :
 
 * <em>Passer à l’option suivante</em>&nbsp;: appuyez sur la touche du clavier que vous souhaitez associer (nous vous recommandons <kbd>Tab</kbd> pour conserver les touches utilisées lors de la navigation sur un ordinateur).
 * <em>Sélectionner</em>&nbsp;: appuyez sur la touche du clavier que vous souhaitez associer (nous vous recommandons <kbd>Entrée</kbd> pour conserver les touches utilisées lors de la navigation sur un ordinateur).
 
 Une fois la première étape de configuration terminée (avec le guide de configuration), il sera nécessaire de paramétrer d’autres touches de navigation :
 
-* <em lang="en">Switch Access</em> &gt; Paramètres &gt; Attribuer des commutateurs pour la recherche_ : Associer le paramètre _Passer à l’option précédente_ avec une touche ou combinaison de touches (nous vous recommandons <kbd>Shift + Tab</kbd>)
-* <em lang="en">Switch Access</em> &gt; Paramètres &gt; Attribuer des commutateurs à des actions_ : Associer le paramètre <em>Retour</em> avec une touche ou combinaison de touches (nous vous recommandons <kbd>ESC</kbd>)
+* <em lang="en">Switch Access</em> &gt; <em>Paramètres</em> &gt; <em>Attribuer des commutateurs pour la recherche</em> : Associer le paramètre _Passer à l’option précédente_ avec une touche ou combinaison de touches (nous vous recommandons <kbd>Maj</kbd>+<kbd>Tab</kbd>)
+* <em lang="en">Switch Access</em> &gt; <em>Paramètres</em> &gt; <em>Attribuer des commutateurs à des actions</em> : Associer le paramètre <em>Retour</em> avec une touche ou combinaison de touches (nous vous recommandons <kbd>Échap</kbd>)
 
 #### Applications de tests
 
@@ -260,11 +259,11 @@ Pour réaliser certains tests sur des applications Android, des applications tie
 
 #### Activer les options pour les développeurs sur Android
 
-Il peut être utile pour certains tests, d’avoir accès aux options pour les développeurs sur Android. Ces options sont masquées par défaut dans les paramètres du système. Pour les rendre visible, il faut effectuver une manipulation : 
-- Depuis l’écran des paramètres, rechercher &laquo;&nbsp;Numéro du Build&nbsp;&raquo; ;
+Il peut être utile pour certains tests, d’avoir accès aux options pour les développeurs sur Android. Ces options sont masquées par défaut dans les paramètres du système. Pour les rendre visible, il faut effectuer une manipulation : 
+- Depuis l’écran des paramètres, rechercher &laquo;&nbsp;Numéro du Build&nbsp;&raquo; ;
 - Accéder à l’écran contenant cette information puis taper 7 fois sur l’option jusqu’à ce que le message &laquo;&nbsp;Vous êtes maintenant développeur&nbsp;&raquo; apparaisse à l’écran.
 
-Selon la version d’Android, le chemin ou les appelations peuvent varier. Consulter [la documentation officielle pour des informations adaptées au terminal utilisé](https://developer.android.com/studio/debug/dev-options?hl=fr).
+Selon la version d’Android, le chemin ou les appellations peuvent varier. Consulter [la documentation officielle pour des informations adaptées au terminal utilisé](https://developer.android.com/studio/debug/dev-options?hl=fr).
 
 #### Modifier la taille de police sur iOS
 
@@ -272,7 +271,7 @@ Dans iOS, il est possible d’afficher une jauge des tailles de textes qui donne
 
 Selon la version d’iOS, il existe des méthodes différentes pour personnaliser le centre de contrôle et ainsi ajouter le paramètre &laquo;&nbsp;Taille du texte&nbsp;&raquo;. [La documentation officielle les détaille pour les versions iOS 12 à 18](https://support.apple.com/fr-fr/guide/iphone/iph59095ec58/ios#iph83c5f986c). 
 
-On peut constater que le paramètre permet d’atteindre 190% ou 235% d’agrandissement, mais jamais 200%, ce palier n’existe pas pour l’instant. 190% étant plus proche de 200%, c’est la valeur que la méthodologie suggère de tester.
+On peut constater que le paramètre permet d’atteindre 190 % ou 235 % d’agrandissement, mais jamais 200 %, ce palier n’existe pas pour l’instant. 190 % étant plus proche de 200 %, c’est la valeur que la méthodologie suggère de tester.
 
 #### Diffuser l’écran du terminal mobile
 
@@ -330,8 +329,8 @@ Si lors des évaluations, la taille de certains textes n’est pas évidente (pa
 1. Déterminer la taille de l’écran du terminal de test&nbsp;:
 	- activer Safari (sous iOS) ou Chrome (sous Android) et naviguer jusqu’à [cssunitconverter.com](https://cssunitconverter.com/viewport-size-screen-resolution-checker)&nbsp;;
 	- repérer la valeur &laquo;&nbsp;<em lang="en">Your viewport size is</em>&nbsp;&raquo;. 
-1. Réinitialiser la taille de la police par défaut dans l’application pour évaluer le texte à 100%. 
-	- Dans iOS, le plus simple est de passer par la jauge disponible dans [le centre de contrôle](methodo-test.md#modifier-la-taille-de-police-sur-ios) pour rétablir la taille à 100%. 
+1. Réinitialiser la taille de la police par défaut dans l’application pour évaluer le texte à 100 %. 
+	- Dans iOS, le plus simple est de passer par la jauge disponible dans [le centre de contrôle](methodo-test.md#modifier-la-taille-de-police-sur-ios) pour rétablir la taille à 100 %. 
 	- Dans Android, s’il existe dans l’écran des paramètres de taille (*Paramètres > Accessibilité > Taille de la police*), activez la fonction permettant de réinitialiser la taille de la police. Sinon, réduire la taille pour atteindre le premier ou le second pas de la jauge, selon la taille initiale. 
 1. Réaliser une capture d’écran depuis le terminal mobile et l’importer sur l’ordinateur (voir ci-dessus, c’est la méthode à privilégier afin de garantir que les tailles seront préservées).
 1. Ouvrir la capture dans un logiciel de retouche d’images&nbsp;: 
@@ -349,10 +348,10 @@ Si lors des évaluations, la taille de certains textes n’est pas évidente (pa
 		- le mieux est de démarrer depuis une majuscule, sinon d’inclure une lettre du type &laquo;&nbsp;d&nbsp;&raquo;, &laquo;&nbsp;t&nbsp;&raquo; ou &laquo;&nbsp;b&nbsp;&raquo;&nbsp;;
 		- vous pouvez zoomer sur la capture d’écran pour réaliser la sélection la plus précise possible, cela n’influe pas sur le calcul de la hauteur.
 	- repérer dans le logiciel la hauteur du rectangle ainsi défini&nbsp;: 
-		- dans &laquo;&nbsp;Aperçu&nbsp;&raquo; la valeur s’affiche juste à côté de la sélection, la hauteur est la seconde valeur&nbsp;&raquo;&nbsp;;
-		- dans &laquo;&nbsp;Paint&nbsp;&raquo; les valeurs s’affichent dans la barre d’état en bas de la fenêtre du logiciel, la hauteur est la seconde valeur&nbsp;&raquo;.
+		- dans &laquo;&nbsp;Aperçu&nbsp;&raquo; la valeur s’affiche juste à côté de la sélection, la hauteur est la seconde valeur&nbsp;;
+		- dans &laquo;&nbsp;Paint&nbsp;&raquo; les valeurs s’affichent dans la barre d’état en bas de la fenêtre du logiciel, la hauteur est la seconde valeur.
 
-#### Web view (vues web) : debogage distant USB
+#### Web view (vues web) : débogage distant USB
 
 Lorsque des web views sont intégrées dans les applications, il peut être utile d’avoir directement accès au code afin de réaliser certains tests. Nous renvoyons vers les documentations des éditeurs.
 

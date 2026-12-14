@@ -10,12 +10,14 @@ Pour le clavier externe, [certains paramétrages sont nécessaires pour que le p
 1. Parcourir l’ensemble des composants interactifs.
 1. Vérifier : 
 	- qu’il peut être atteint avec le lecteur d’écran ;
-	- qu’il peut être activé avec le lecteur d’écran. 
+	- qu’il peut être activé avec le lecteur d’écran ;
+	- s’il est masqué et a vocation à être rendu visible, qu’il peut être rendu visible avec le lecteur d’écran.
 1. Si c’est un composant modifiable (champ de saisie, case à cocher, potentiomètre), vérifier qu’il peut être modifié avec le lecteur d’écran.
 1. Connecter un **clavier externe** (et [paramétrer la navigation au clavier](methodo-test.md#clavier-externe)).
 1. Parcourir l’ensemble des composants interactifs.
 1. Vérifier : 
 	- qu’il peut être atteint avec les touches du clavier ;
-	- qu’il peut être activé avec la touche dédiée du clavier.
+	- qu’il peut être activé avec la touche dédiée du clavier ;
+	- s’il est masqué et a vocation à être rendu visible, qu’il peut être rendu visible avec le clavier.
 1. Si c’est un composant modifiable (champ de saisie, case à cocher, potentiomètre), vérifier qu’il peut être modifié avec les touches du clavier.
 1. Si c’est le cas, **le critère est validé**.
