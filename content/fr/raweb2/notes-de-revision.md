@@ -67,9 +67,9 @@ L’ensemble du référentiel a été réécrit pour s’aligner avec les appell
 
 Les critères, tests ou conditions liés aux alternatives ont été supprimés. Par exemple : 
 
-- Le critère 7.2 du RAWEB 1.1 <q>« Pour chaque script ayant une alternative, cette alternative est-elle pertinente ? »</q>
-- Dans le critère 7.1 du RAWEB 1.1 <q>« Chaque script est-il, si nécessaire, compatible avec les technologies d’assistance ? »</q> la condition <q>« Une alternative accessible permet d’accéder aux mêmes fonctionnalités. »</q> a été supprimée.
-- Dans le test 1.2.5, la condition <q>« Un mécanisme permet à l’utilisateur de remplacer l’élément `<canvas>` par un contenu alternatif. »</q> a été supprimée.
+- Le critère 7.2 du RAWEB 1.1 <q>Pour chaque script ayant une alternative, cette alternative est-elle pertinente ?</q>
+- Dans le critère 7.1 du RAWEB 1.1 <q>Chaque script est-il, si nécessaire, compatible avec les technologies d’assistance ?</q> la condition <q>Une alternative accessible permet d’accéder aux mêmes fonctionnalités.</q> a été supprimée.
+- Dans le test 1.2.5, la condition <q>Un mécanisme permet à l’utilisateur de remplacer l’élément `<canvas>` par un contenu alternatif.</q> a été supprimée.
 
 Pour mémoire, ils sont rappelés dans les méthodologies des tests qui y faisaient déjà appel dans le RAWeb1.1.
 
@@ -143,13 +143,13 @@ Le critère [4.8](criteres.html#crit-4-8) est ajouté pour évaluer la synchroni
 
 #### Nouveau test 
 
-Les critères évaluant la présence d’une audiodescription ([4.6](criteres.html#crit-4-6) et [4.7](criteres.html#crit-4-7)) évoluent. Un nouveau test (4.6.2) est ajouté qui autorise, dans le cas d’un <q>« média temporel synchronisé pré-enregistré dont l’accès aux informations visuelles importantes ne dépend pas de la temporalité de la vidéo »</q> de proposer une alternative texte au contenu visible dans la vidéo, plutôt qu’une audiodescription (en application de la technique WCAG [G203](https://www.w3.org/WAI/WCAG22/Techniques/general/G203)). Le test 4.7.2 en évalue la pertinence.
+Les critères évaluant la présence d’une audiodescription ([4.6](criteres.html#crit-4-6) et [4.7](criteres.html#crit-4-7)) évoluent. Un nouveau test (4.6.2) est ajouté qui autorise, dans le cas d’un <q>média temporel synchronisé pré-enregistré dont l’accès aux informations visuelles importantes ne dépend pas de la temporalité de la vidéo</q> de proposer une alternative texte au contenu visible dans la vidéo, plutôt qu’une audiodescription (en application de la technique WCAG [G203](https://www.w3.org/WAI/WCAG22/Techniques/general/G203)). Le test 4.7.2 en évalue la pertinence.
 
 #### Exigences modifiées
 
 Dans le RAWEB 1.1, il était demandé la présence d’une piste de sous-titres vocalisés. L’exigence de la norme a évolué, ainsi le critère [4.14](criteres.html#crit-4-14) ne réclame plus une telle implémentation, mais attend simplement que si une telle piste de vocalisation des sous-titres est présente, elle puisse être lancée par les utilisateurs.
 
-Dans le critère [4.15](criteres.html#crit-4-15) <q>« La séquence sonore a une durée inférieure ou égale à 3 secondes »</q> n’est plus une condition de conformité, et devient un critère d’applicabilité du critère. Un cas particulier est donc ajouté <q>« Le critère ne s’applique pas lorsque le son déclenché automatiquement a une durée inférieure ou égale à 3 secondes »</q>.
+Dans le critère [4.15](criteres.html#crit-4-15) <q>La séquence sonore a une durée inférieure ou égale à 3 secondes</q> n’est plus une condition de conformité, et devient un critère d’applicabilité du critère. Un cas particulier est donc ajouté <q>Le critère ne s’applique pas lorsque le son déclenché automatiquement a une durée inférieure ou égale à 3 secondes</q>.
 
 #### Exigences déplacées 
 
@@ -241,7 +241,7 @@ Le critère des titres a été divisé en deux critères [9.1](criteres.html#cri
 
 ### Présentation de l’information
 
-Le critère [10.2](criteres.html#crit-10-2) a été reformulé pour une meilleure compréhension de l’attendu. Dans le RAWEB 1.1 on parlait de <q>« compréhensibles lorsque les feuilles de styles sont désactivées »</q>, dorénavant on demande de vérifier que <q>« l’ordre de restitution par les technologies d’assistance est cohérent »</q>. 
+Le critère [10.2](criteres.html#crit-10-2) a été reformulé pour une meilleure compréhension de l’attendu. Dans le RAWEB 1.1 on parlait de <q>compréhensibles lorsque les feuilles de styles sont désactivées</q>, dorénavant on demande de vérifier que <q>l’ordre de restitution par les technologies d’assistance est cohérent</q>. 
 
 #### Nouveaux critères
 

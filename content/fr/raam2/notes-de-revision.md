@@ -103,13 +103,13 @@ Le critère [4.8](criteres.html#crit-3-8) est ajouté pour évaluer la synchroni
 
 #### Nouveau test 
 
-Les critères évaluant la présence d’une audiodescription ([3.6](criteres.html#crit-3-6) et [3.7](criteres.html#crit-3-7)) évoluent. Un nouveau test (3.6.2) est ajouté qui autorise, dans le cas d’un <q>« média temporel synchronisé pré-enregistré dont l’accès aux informations visuelles importantes ne dépend pas de la temporalité de la vidéo »</q> de proposer une alternative texte au contenu visible dans la vidéo, plutôt qu’une audiodescription (en application de la technique WCAG [G203](https://www.w3.org/WAI/WCAG22/Techniques/general/G203)). Le test 3.7.2 en évalue la pertinence.
+Les critères évaluant la présence d’une audiodescription ([3.6](criteres.html#crit-3-6) et [3.7](criteres.html#crit-3-7)) évoluent. Un nouveau test (3.6.2) est ajouté qui autorise, dans le cas d’un <q>média temporel synchronisé pré-enregistré dont l’accès aux informations visuelles importantes ne dépend pas de la temporalité de la vidéo</q> de proposer une alternative texte au contenu visible dans la vidéo, plutôt qu’une audiodescription (en application de la technique WCAG [G203](https://www.w3.org/WAI/WCAG22/Techniques/general/G203)). Le test 3.7.2 en évalue la pertinence.
 
 #### Exigences modifiées
 
 Dans le RAAM 1.1, il était demandé la présence d’une piste de sous-titres vocalisés. L’exigence de la norme a évolué, ainsi le critère [3.14](criteres.html#crit-3-14) ne réclame plus une telle implémentation, mais attend simplement que si une telle piste de vocalisation des sous-titres est présente, elle puisse être lancée par les utilisateurs.
 
-Dans le critère [3.15](criteres.html#crit-3-15) <q>« La séquence sonore a une durée inférieure ou égale à 3 secondes »</q> n’est plus une condition de conformité, et devient un critère d’applicabilité du critère. Un cas particulier est donc ajouté <q>« Le critère ne s’applique pas lorsque le son déclenché automatiquement a une durée inférieure ou égale à 3 secondes »</q>.
+Dans le critère [3.15](criteres.html#crit-3-15) <q>La séquence sonore a une durée inférieure ou égale à 3 secondes</q> n’est plus une condition de conformité, et devient un critère d’applicabilité du critère. Un cas particulier est donc ajouté <q>Le critère ne s’applique pas lorsque le son déclenché automatiquement a une durée inférieure ou égale à 3 secondes</q>.
 
 Le critère [3.9](criteres.html#crit-3-9) n’évalue plus la présence d’une audiodescription que pour pour les médias synrchonisés (et le critère [3.10](criteres.html#crit-3-10) la pertinence de l’audiodescription uniquement pour les médias synrchonisés). En effet, les médias seulement vidéo peuvent être accompagnés d’une transcription textuelle ou d’une audiodescription (déjà évaluée sur les critères [3.2](criteres.html#crit-3-2) et [3.3](criteres.html#crit-3-3)), une seule des deux suffit. L’audiodescription n’est requise que pour les médias synchronisés.
 
