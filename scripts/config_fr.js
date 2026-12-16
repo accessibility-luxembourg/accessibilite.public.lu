@@ -338,7 +338,9 @@ const config = {
                     "menu": "Notes de révision",
                     "name": "raam2/notes-revision",
                     "md": "./content/fr/raam2/notes-de-revision.md", 
-                    "prefix": "../.." 
+                    "prefix": "../..",
+                    "genSummary": "ol", 
+                    "summaryTitle": "Sommaire"
                 },                              
                 {
                     "title": "RAAM 2 : Références",
