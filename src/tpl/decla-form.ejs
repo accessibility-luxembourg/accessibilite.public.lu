@@ -6,11 +6,17 @@
 </script>
 <script src="<%= prefix %>/js/ejs.min.js"></script>
 <script type="module" src="<%= prefix %>/js/form-decla.js"></script>
-<% const urlNoscript = `${prefix}/${lang}/files/template-decla-${lang}.docx`; %>
+<% 
+const urlNoscript = `${prefix}/${lang}/files/template-decla-${lang}.docx`;
+const urlLaw2019 = `https://legilux.public.lu/eli/etat/leg/loi/2019/05/28/a373/jo`;
+const urlLaw2023 = `https://legilux.public.lu/eli/etat/leg/loi/2023/03/08/a133/consolide/20250628`;
+const osaps = `https://accessibilite-produits-services.public.lu/fr/actualites/articles/obligationsdeclaratives.html`;
+%>
 <noscript class="alert alert-danger"><%- __`Please note: this form requires JavaScript to function correctly. If you are unable to activate JavaScript, we also offer a <a href="${urlNoscript}">statement template in Word format</a> (28 KB).` %></noscript>
 
 <div id="form">
 <p><%= __("You can use this form to create an accessibility statement.") %></p>
+<p><%- __`The accessibility statement is a legal obligation for <strong>public sector bodies subject to the <a href="${urlLaw2019}">law of 28 May 2019</a></strong>. Regarding the accessibility of services subject to the <a href="${urlLaw2023}">law of 8 March 2023</a>, the <a href="${osaps}">declarative obligations</a> are different.` %></p>
 
     <h3><%= __("Instructions") %></h3>
     <p><%= __("The accessibility statement must be easy for the user to find. A link to the statement should be available on every web page, for example in a fixed footer. For mobile applications, the statement must be available on the website of the organisation responsible for the mobile application in question or appear with other information available when the application is downloaded. If the site is available in several languages, it is recommended that the statement be provided in each language of the site.") %></p>
