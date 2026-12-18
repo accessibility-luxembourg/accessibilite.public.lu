@@ -5,7 +5,7 @@
 <div id="mappingRAWeb2-1">
     <table class="diffTable filterable">
         <thead>
-        <tr><th scope="col">RAAM&nbsp;2</th><th scope="col">WCAG</th><th scope="col">EN 301 549 v4</th><th scope="col"><%= __('WCAG Techs') %></th></tr>
+        <tr><th scope="col">RAAM&nbsp;2</th><th scope="col">WCAG</th><th scope="col">EN 301 549 v4</th></tr>
         </thead>
         <tbody>
             <% topics.forEach(topic => {     
@@ -26,12 +26,6 @@
                 <% } %>
             </td>
             <td><%- langOnEUNorm(crit.criterium.references.norm, lang) %></td>
-            <td><% if (crit.criterium.references.techniques !== undefined && crit.criterium.references.techniques.length !== 0) { %>
-                        <% let techs = crit.criterium.references.techniques.map(e => { return e.trim() })
-                            techs.forEach(e => { %><a href="<%= tech2URL(e) %>" hreflang="en"><%= e %></a><%= (techs.indexOf(e) != (techs.length-1))?', ': '.' %><% }) 
-                        %>
-                <% } %>
-            </td>
         </tr>
         <% })
         }) %>
