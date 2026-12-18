@@ -16,7 +16,7 @@
                 </details>
             <% } %>
             <% if (e.definitions !== undefined && e.definitions.length !== 0) { %>
-                <details class="cited-glossary-entry">
+                <details class="cited-glossary-entry definition">
                 <summary><%= __("Cited in")+ ` ${e.definitions.length}` %> <%= (e.definitions.length == 1)?__("definition"):__("definitions") %></summary>
                 <ul>
                 <% e.definitions.forEach(d => { %>

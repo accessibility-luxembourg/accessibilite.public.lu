@@ -285,13 +285,13 @@ html, body {
   background-color: white;
 }
 
-.RAWebMaster details summary, .RAWebMasterHeader details summary {
+.RAWebMaster details summary, .RAWebMasterHeader details summary, details.cited-glossary-entry > summary {
   margin: 0.5rem 0;
   font: 500 0.9rem "Fira Sans";
   cursor: pointer;
 }
 
-.RAWebMaster details.discover > summary {
+.RAWebMaster details.discover > summary, details.cited-glossary-entry > summary {
   margin: 0;
   border: 1px solid #cbd5e1;
   border-bottom: none;
@@ -304,25 +304,30 @@ html, body {
   padding: 8px 10px;
 }
 
-.RAWebMaster :not(details.discover) + details.discover > summary { /* first element */
+.RAWebMaster :not(details.discover) + details.discover > summary, :not(details.cited-glossary-entry) + details.cited-glossary-entry > summary { /* first element */
   border-radius: 6px 6px 0 0;
 }
 
-.RAWebMaster details.discover:not(:has(+ details)) > summary { /* last element */
+.RAWebMaster details.discover:not(:has(+ details)) > summary, details.cited-glossary-entry:not(:has(+ details)) > summary { /* last element */
   border-bottom: 1px solid #cbd5e1 !important;
   border-radius: 0 0 6px 6px;
 }
 
-.RAWebMaster details.discover[open]:not(:has(+ details)) > summary { /* last element */
+.RAWebMaster :not(details.discover) + details.discover:not(:has(+ details)) > summary,
+:not(details.cited-glossary-entry) + details.cited-glossary-entry:not(:has(+ details)) > summary { /* only element: first AND last */
+  border-radius: 6px;
+}
+
+.RAWebMaster details.discover[open]:not(:has(+ details)) > summary, details.cited-glossary-entry[open]:not(:has(+ details)) > summary {
   border-radius: 0;
 }
 
-.RAWebMaster details.discover[open] > summary:focus-visible {
+.RAWebMaster details.discover[open] > summary:focus-visible, details.cited-glossary-entry[open] > summary:focus-visible {
   background-color: #881600;
   border-color: #881600;
 }
 
-.RAWebMaster details.discover > summary::after {
+.RAWebMaster details.discover > summary::after, details.cited-glossary-entry > summary::after {
   content: '';
   width: 0; 
   height: 0; 
@@ -331,18 +336,18 @@ html, body {
   transition: 0.2s;
 }
 
-.RAWebMaster details.discover[open] > summary {
+.RAWebMaster details.discover[open] > summary, details.cited-glossary-entry[open] > summary {
   background: #183B67;
   border-color: #183B67 !important;
   color: white;
 }
 
-.RAWebMaster details.discover[open] > summary::after {
+.RAWebMaster details.discover[open] > summary::after, details.cited-glossary-entry[open] > summary::after {
   transform: rotate(-180deg);
   border-top-color: white;
 }
 
-.RAWebMaster details.discover summary::-webkit-details-marker {
+.RAWebMaster details.discover summary::-webkit-details-marker, details.cited-glossary-entry summary::-webkit-details-marker {
   display: none;
 }
 
@@ -677,6 +682,36 @@ ul.glossary {
   margin-left: 1rem;
 }
 
+.cited-glossary-entry {
+  cursor: pointer;
+  max-width: 600px;
+}
+
+.cited-glossary-entry ul {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.cited-glossary-entry ul li {
+  border-radius: 2px;
+  background-color: #313740;
+  width: 2.2rem;
+  padding: 0;
+  text-align: center;
+  font-size: 0.7rem;
+  list-style: none;
+}
+
+.cited-glossary-entry ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+.cited-glossary-entry.definition ul li {
+  width: fit-content;
+}
 
 /* mapping table */
 div.mappingSwitch {
@@ -777,9 +812,12 @@ details.cited-glossary-entry {
 }
 
 details.cited-glossary-entry:has(+ details.cited-glossary-entry) {
-  margin-bottom: 0.5em;
+  margin-bottom: 0;
 }
 
+details.cited-glossary-entry[open] summary {
+  margin-bottom: 1em;
+}
 
 /* column filters (tableFilter.js) */
 .table-filter-controls button {
