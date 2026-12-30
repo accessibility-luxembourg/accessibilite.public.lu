@@ -79,10 +79,5 @@ For some specific pages like criteria and glossaries, some extra attributes are 
 - "template": name of the template file to be used
 - "data": data source to be used to generate the file
 
-
-
-
-
-
 ## License
 This software is (c) [Information and press service](https://sip.gouvernement.lu/en.html) of the luxembourgish government and licensed under the MIT license.
