@@ -40,6 +40,7 @@ Certains contenus sont exemptés de l’obligation d’accessibilité et se situ
 
 - les formats de fichiers bureautiques publiés avant le 23 septembre 2018, sauf si ces contenus sont nécessaires pour les besoins de processus administratifs actifs concernant des tâches effectuées par l’organisme du secteur public concerné ;
 - les médias temporels préenregistrés publiés avant le 23 septembre 2020 ;
+- les médias temporels diffusés en direct ;
 - les cartes et les services de cartographie en ligne, pour autant que les informations essentielles soient fournies sous une forme numérique accessible pour ce qui concerne les cartes destinées à la navigation ;
 - les contenus de tiers qui ne sont ni financés, ni développés par, ni sous le contrôle de l’organisme du secteur public concerné ;
 - les reproductions de pièces de collections patrimoniales qui ne peuvent être rendues totalement accessibles en raison :
@@ -48,7 +49,7 @@ Certains contenus sont exemptés de l’obligation d’accessibilité et se situ
 - le contenu d’extranets et d’intranets, à savoir de sites Internet qui ne sont accessibles qu’à un groupe restreint de personnes et non au grand public, publié avant le 23 septembre 2019 jusqu’à ce que ces sites Internet fassent l’objet d’une révision en profondeur ;
 - le contenu de sites Internet et d’applications mobiles qui sont considérés comme des archives, à savoir qu’ils ne présentent que des contenus qui ne sont pas nécessaires pour les besoins de processus administratifs actifs, ni mis à jour ou modifiés après le 23 septembre 2019.
 
-**Attention** : les médias temporels diffusés en direct, que la loi de 2019 exemptait, sont désormais concernés par la [loi du 8 mars 2023](https://legilux.public.lu/eli/etat/leg/loi/2023/03/08/a133/jo), dédiée à l'accessibilité des produits et services. Si cette loi cible essentiellement le secteur privé, le secteur public est lui aussi concerné, par exemple en mettant à disposition du public des livres numériques. Nous vous invitons à vous référer à la loi pour prendre connaissance de la liste des produits et services concernés.
+**Attention** : les médias temporels diffusés en direct, que la loi de 2019 exempte, sont désormais concernés par la [loi du 8 mars 2023](https://legilux.public.lu/eli/etat/leg/loi/2023/03/08/a133/jo), dédiée à l'accessibilité des produits et services. Si cette loi cible essentiellement le secteur privé, le secteur public peut lui aussi être concerné, par exemple en mettant à disposition du public des livres numériques. Nous vous invitons à vous référer à la loi pour prendre connaissance de la liste des produits et services concernés.
 
 #### Norme de référence et niveau de conformité
 

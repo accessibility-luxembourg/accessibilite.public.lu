@@ -2,6 +2,6 @@ When citizens encounter an accessibility problem with a public sector website or
 
 If they are not satisfied with the results of this procedure, they can contact the [Information and Press Service](https://sip.gouvernement.lu/en.html), the body responsible for monitoring accessibility, via its [online complaints form](https://sip.gouvernement.lu/en/support/reclamation-accessibilite.html), or the [Ombudsman](http://www.ombudsman.lu/) of the Grand Duchy of Luxembourg. The Information and Press Service undertakes to reply to any complaint by e-mail within one month at the latest.
 
-For all complaints relating to digital accessibility, please use our [complaints form](https://sip.gouvernement.lu/en/support/reclamation-accessibilite.html).
+For any complaint regarding the digital accessibility of a public sector website or app, please use our [complaint form](https://sip.gouvernement.lu/en/support/reclamation-accessibilite.html).
 
-For any complaint regarding the accessibility of a product or service (see the [list in our introductory article](https://accessibilite.public.lu/en/news/2023-02-27-european_accessibility_act.html)), please [report the issue to the OSAPS](https://accessibilite-produits-services.public.lu/en/citoyens/signaler.html).
+For any complaint regarding the accessibility of a product or service (see the [list in our introductory article](https://accessibilite.public.lu/en/news/2023-02-27-european_accessibility_act.html)), please [report the issue to OSAPS](https://accessibilite-produits-services.public.lu/en/citoyens/signaler.html).
